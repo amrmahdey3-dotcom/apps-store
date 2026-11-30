@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>متجر تطبيقات عمرو مهدي — Amr Mahdey Apps</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A1B33'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23FFD666' font-family='sans-serif' font-weight='bold'%3E%D9%85%3C/text%3E%3C/svg%3E">
 <meta name="description" content="متجر تطبيقات عمرو مهدي: أدوات عملية مجانية للتجربة من المتصفح — شبكات، شؤون موظفين، بحث عن شغل، وبناء سيرة ذاتية. من غير حساب ومن غير تثبيت.">
 <style>
 :root{
@@ -68,13 +69,176 @@ h2{font-size:1.5rem;margin-bottom:6px}
 .note{background:var(--gold-soft);border:1px solid var(--gold-500);border-radius:10px;padding:12px 14px;margin-top:14px;font-size:.95rem}
 .soon{opacity:.92}
 .soon .tag{background:var(--surface-2);color:var(--ink);border:1px dashed var(--gold-500)}
-.published .demo{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
 #soon .grid{grid-template-columns:repeat(2,1fr)}
 .empty{display:none;text-align:center;color:var(--muted);padding:24px 0}
 footer{background:var(--navy-950);color:#CFE0F2;padding:28px 0;text-align:center}
 footer a{color:var(--gold)}
 ul{padding-inline-start:20px}
 @media(max-width:560px){.hero{padding:32px 0 40px}nav{width:100%}#soon .grid{grid-template-columns:1fr}}
+
+.amui-xnav{background:linear-gradient(135deg,var(--navy-900,#10233F),var(--navy-950,#0A1B33));color:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(255,214,102,.35)}
+.amui-xnav-row{display:flex;align-items:center;gap:2px;max-width:1080px;margin:0 auto;padding:6px 12px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+.amui-xnav-row::-webkit-scrollbar{display:none}
+.amui-xnav-brand{font-weight:800;font-size:.95rem;color:#fff;text-decoration:none;padding:6px 10px;flex:none}
+.amui-xnav-brand span{color:var(--gold,#FFD666)}
+.amui-xnav-row a.amui-xlink{color:var(--gold,#FFD666);text-decoration:none;padding:6px 9px;border-radius:8px;font-size:.88rem;flex:none}
+.amui-xnav-row a.amui-xlink:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.amui-xnav-row a.amui-xlink[aria-current="page"]{background:rgba(255,214,102,.18);color:#fff;font-weight:700}
+.amui-xnav-sep{color:rgba(255,255,255,.35);flex:none;padding:0 2px}
+.amui-xfoot{background:linear-gradient(135deg,var(--navy-900,#10233F),var(--navy-950,#0A1B33));color:#CFE0F2;margin-top:32px}
+.amui-xfoot-inner{max-width:1080px;margin:0 auto;padding:20px 16px 24px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+.amui-xfoot-links{display:flex;flex-wrap:wrap;gap:6px 16px}
+.amui-xfoot a{color:var(--gold,#FFD666);text-decoration:none;font-size:.92rem}
+.amui-xfoot a:hover{color:#fff;text-decoration:underline}
+.amui-xfoot-credit{font-size:.9rem;color:#CFE0F2}
+.amui-xfoot-credit b{color:#fff}
+/* Cross-cutting fix 2026-11-30: the shared cross-links bar must NOT be sticky —
+   a sticky xnav covers the site's own sticky header (and its theme button) on scroll. */
+.amui-xnav{position:static !important}
+
+.amui-xnav{background:linear-gradient(135deg,var(--navy-900,#10233F),var(--navy-950,#0A1B33));color:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(255,214,102,.35)}
+.amui-xnav-row{display:flex;align-items:center;gap:2px;max-width:1080px;margin:0 auto;padding:6px 12px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+.amui-xnav-row::-webkit-scrollbar{display:none}
+.amui-xnav-brand{font-weight:800;font-size:.95rem;color:#fff;text-decoration:none;padding:6px 10px;flex:none}
+.amui-xnav-brand span{color:var(--gold,#FFD666)}
+.amui-xnav-row a.amui-xlink{color:var(--gold,#FFD666);text-decoration:none;padding:6px 9px;border-radius:8px;font-size:.88rem;flex:none}
+.amui-xnav-row a.amui-xlink:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.amui-xnav-row a.amui-xlink[aria-current="page"]{background:rgba(255,214,102,.18);color:#fff;font-weight:700}
+.amui-xnav-sep{color:rgba(255,255,255,.35);flex:none;padding:0 2px}
+.amui-xfoot{background:linear-gradient(135deg,var(--navy-900,#10233F),var(--navy-950,#0A1B33));color:#CFE0F2;margin-top:32px}
+.amui-xfoot-inner{max-width:1080px;margin:0 auto;padding:20px 16px 24px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
+.amui-xfoot-links{display:flex;flex-wrap:wrap;gap:6px 16px}
+.amui-xfoot a{color:var(--gold,#FFD666);text-decoration:none;font-size:.92rem}
+.amui-xfoot a:hover{color:#fff;text-decoration:underline}
+.amui-xfoot-credit{font-size:.9rem;color:#CFE0F2}
+.amui-xfoot-credit b{color:#fff}
+
+/* AMUI:START — Amr Mahdey UI shared snippet v1 (extracted 2026-11-30)
+   Source: ~/workspace/apps/template/amr-mahdey-ui.css v7.0 (round 31 / publish 19).
+   Contains ONLY what is provably shared across the apps:
+   (1) the v5 extension tokens (section A) — byte-identical in all 5 app files;
+   (2) the RTL-hardening rules (section D, round 31) + the one [dir="rtl"] rule
+       from section C (switch knob direction).
+   DELIBERATELY EXCLUDED:
+   - Base palette / type / spacing tokens (:root light + body.dark) — drift-audit §B:
+     CV Builder's values differ; unifying them now would change its pixels.
+   - The icon registry (section B, 64 --ic-* data-URI vars) — provably shared in the
+     apps, but the sites use their own inline SVG icons; registry lives at
+     ~/workspace/apps/template/icons.json if a site agent needs it.
+   - Section C shared rules (buttons, cards, modals, toasts, grids) — they reference
+     per-app tokens (--brand, --surface, --line, ...) whose values differ per app.
+   - Self-hosted @font-face rules — the sites do not share the apps' fonts/ layout.
+   Usage: paste this whole block between the AMUI:START / AMUI:END markers in a
+   site's <style>. All RTL rules are scoped to [dir="rtl"], so LTR renders are
+   unaffected. */
+/* ---- A. Extended tokens (v5, byte-identical in all 5 app files) ---- */
+:root{--sp-7:28px;--sp-10:40px;--sp-12:48px;--sp-16:64px;--fs-xs:11px;--fs-h3:15px;--fs-lead:17px;--z-nav:20;--z-modal:100;--z-toast:120;--focus-ring:0 0 0 3px rgba(14,165,233,.35);--ease:.15s ease;--container:1080px;--container-wide:1200px;--container-xl:1280px}
+/* ---- C. (one rule) RTL switch knob — from section C, line 150 ---- */
+[dir="rtl"] .r28-switch input:checked+.track::after{transform:translateX(-20px)}
+/* ---- D. RTL hardening (v7, round 31) ----
+   Every rule here is scoped to [dir="rtl"] (or to opt-in utility
+   classes no element uses yet), so LTR renders are pixel-identical
+   to v6. Verified on /tmp copies: LTR screenshots before/after are
+   identical (see template/rtl-audit.md §5). What the shared source
+   CANNOT fix — per-app selectors that outrank these rules, inline
+   styles, and JS-rendered markup — is listed per file in the audit
+   as exact fixes for the file agents. */
+
+/* D.0 Safe-area insets are PHYSICAL screen edges: in RTL the
+   inline-start edge is the physical right edge, so it must take
+   the right inset (and vice versa). LTR keeps the v6 values. */
+[dir="rtl"] main{padding-inline-start:max(16px,env(safe-area-inset-right,0px));padding-inline-end:max(16px,env(safe-area-inset-left,0px))}
+
+/* D.1 Directional icons flip; symmetric icons never do. Mark an
+   icon directional in markup: class="ic ic--dir", class="flip-rtl",
+   or svg[data-dir="flip"]. Applies to arrows, chevrons, send,
+   undo/redo, forward/back, external-link arrows. (The portal's
+   .open-link arrow already flips per-app; this is the shared rule
+   for the other four files.) */
+[dir="rtl"] .ic--dir,[dir="rtl"] .flip-rtl,[dir="rtl"] svg[data-dir="flip"]{transform:scaleX(-1)}
+
+/* D.2 Nav / tab fade edges mirror in RTL. (NetTools, Hub and HR
+   already carry this per-app; the shared rule covers the portal
+   and CV Builder navs too.) */
+[dir="rtl"] nav,[dir="rtl"] .tabs,[dir="rtl"] .tab-nav,[dir="rtl"] .nav-scroll{-webkit-mask-image:linear-gradient(to left,transparent,#000 24px,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(to left,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
+
+/* D.3 Tables: cell text follows the reading direction. This beats
+   per-app `th,td{text-align:left}` on specificity, and the injected
+   region sits after the per-app rules, so it wins ties too.
+   Cells that must stay put (mono results, numbers) keep their own
+   rule — see the per-file fixes in rtl-audit.md. */
+[dir="rtl"] th,[dir="rtl"] td{text-align:start}
+
+/* D.4 Forms: fields and labels read from the inline-start side.
+   Latin-only fields NEVER flip — the type-specific rules below
+   beat the generic rule on specificity. */
+[dir="rtl"] input,[dir="rtl"] select,[dir="rtl"] textarea{text-align:start}
+[dir="rtl"] input::placeholder,[dir="rtl"] textarea::placeholder{text-align:start}
+[dir="rtl"] label{text-align:start}
+[dir="rtl"] input[type="email"],[dir="rtl"] input[type="tel"],[dir="rtl"] input[type="url"],[dir="rtl"] input[type="number"],[dir="rtl"] input[type="password"],[dir="rtl"] input.ltr,[dir="rtl"] select.ltr,[dir="rtl"] textarea.ltr{direction:ltr;text-align:left}
+
+/* D.5 Bidi isolation: numbers, Latin terms, code and keyboard hints
+   inside RTL sentences must not leak direction into neighbours.
+   Wrap them in <bdi>, a dir="ltr" span, .ltr, or .bidi-num.
+   .ltr is free to use in any file; nothing uses it yet, so LTR
+   renders cannot change. */
+.ltr{direction:ltr;unicode-bidi:isolate}
+.bidi-num{unicode-bidi:isolate}
+[dir="rtl"] code,[dir="rtl"] pre,[dir="rtl"] kbd,[dir="rtl"] .mono,[dir="rtl"] .r28-kbd{direction:ltr;unicode-bidi:isolate}
+[dir="rtl"] .r28-chip,[dir="rtl"] .r28-alert{unicode-bidi:isolate}
+
+/* D.6 Progress fill grows from the inline-start edge in RTL (the
+   block already aligns there by the over-constrained-margin rule);
+   only the gradient direction needs mirroring so the brand colour
+   stays at the leading edge. */
+[dir="rtl"] .r28-progress>i{background:linear-gradient(270deg,var(--brand),var(--accent))}
+
+/* D.7 Language switch cleanliness: the switch sets
+   documentElement.dir (ar -> rtl, else ltr) AND .lang. A page that
+   flips its strings without flipping dir is broken by definition —
+   never add a rule that hides [dir] dependence. The language menu
+   itself is anchored with inset-inline-end:0 in four files; CV
+   Builder's right:0 menu is a per-file fix (see rtl-audit.md). */
+[dir="rtl"] .lang-menu [role="menuitemradio"]{text-align:start}
+/* AMUI:END */
+
+/* Amr Stats — anonymous visit counter dashboard */
+.amr-stats-section{padding:28px 0}
+.amr-stats{background:var(--surface,#FFFFFF);border:1px solid var(--line,#DBE2EA);border-radius:14px;padding:20px;box-shadow:0 2px 10px rgba(10,27,51,.06)}
+.amr-stats-title{font-size:1.25rem;margin-bottom:14px;color:var(--ink,#17222E)}
+.amr-stats-title::after{content:"";display:block;width:56px;height:3px;background:var(--gold,#FFD666);border-radius:2px;margin-top:6px}
+.amr-stats-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-bottom:14px}
+.amr-stats-card{background:var(--surface-2,#F5F8FB);border:1px solid var(--line,#DBE2EA);border-radius:12px;padding:14px;text-align:center}
+.amr-stats-num{font-size:1.6rem;font-weight:800;color:var(--brand,#1F4E8C);line-height:1.2}
+.amr-stats-lbl{font-size:.88rem;color:var(--muted,#5B6B7C);margin-top:2px}
+.amr-stats h4{font-size:1rem;margin:14px 0 6px;color:var(--ink,#17222E)}
+.amr-stats-regions{list-style:none}
+.amr-stats-regions li{display:flex;justify-content:space-between;gap:12px;padding:8px 2px;border-bottom:1px dashed var(--line,#DBE2EA);font-size:.95rem}
+.amr-stats-regions li:last-child{border-bottom:0}
+.amr-stats-regions b{color:var(--brand,#1F4E8C);white-space:nowrap}
+.amr-stats-note{font-size:.88rem;color:var(--muted,#5B6B7C);margin:10px 0}
+.amr-stats-age{font-size:.88rem;color:var(--muted,#5B6B7C);background:var(--gold-soft,#FEF3C7);border:1px solid var(--line,#DBE2EA);border-radius:10px;padding:10px 12px;margin-top:12px}
+.amr-stats-refresh{border:1px solid var(--gold-500,#E9B949);background:var(--gold,#FFD666);color:#1A1405;border-radius:10px;padding:8px 14px;cursor:pointer;font-size:.9rem;font-family:inherit;font-weight:700;margin-top:6px}
+.amr-stats-refresh:hover{filter:brightness(.97)}
+.amr-stats-empty{color:var(--muted,#5B6B7C);font-size:.92rem}
+.amr-stats-cloud{margin-top:6px}
+html[data-theme="dark"] .amr-stats{box-shadow:0 2px 12px rgba(0,0,0,.35)}
+html[data-theme="dark"] .amr-stats-age{color:var(--gold-text,#FFD666)}
+/* Amr Stats v2 — mockup layout: chart, region bars, age bars */
+.amr-stats-chart{display:flex;align-items:flex-end;gap:8px;height:120px;padding:10px 4px 0;border-bottom:1px solid var(--line,#DBE2EA)}
+.amr-stats-chart-col{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;height:100%;justify-content:flex-end}
+.amr-stats-chart-val{font-size:.8rem;font-weight:700;color:var(--brand,#1F4E8C)}
+.amr-stats-chart-bar{display:block;width:100%;max-width:34px;background:linear-gradient(180deg,var(--gold,#FFD666),var(--gold-500,#E9B949));border-radius:6px 6px 0 0}
+.amr-stats-chart-lbl{font-size:.72rem;color:var(--muted,#5B6B7C)}
+.amr-stats-bars,.amr-stats-agebars{list-style:none;margin:0;padding:0}
+.amr-stats-bars li,.amr-stats-agebars li{display:flex;align-items:center;gap:10px;padding:7px 2px;border-bottom:1px dashed var(--line,#DBE2EA);font-size:.95rem}
+.amr-stats-bars li:last-child,.amr-stats-agebars li:last-child{border-bottom:0}
+.amr-stats-bars b,.amr-stats-agebars b{color:var(--brand,#1F4E8C);white-space:nowrap}
+.amr-stats-bar-lbl{flex:0 0 110px;font-size:.9rem}
+.amr-stats-bar-track{flex:1;height:10px;background:var(--surface-2,#F5F8FB);border:1px solid var(--line,#DBE2EA);border-radius:6px;overflow:hidden}
+.amr-stats-bar-fill{display:block;height:100%;background:linear-gradient(90deg,var(--brand,#1F4E8C),var(--gold-500,#E9B949))}
+.amr-stats-daysline{font-size:.92rem;color:var(--muted,#5B6B7C);margin:0 0 10px}
+.amr-stats-sub{font-size:.82rem;color:var(--muted,#5B6B7C);font-weight:400}
 </style>
 </head>
 <body>
@@ -90,6 +254,20 @@ ul{padding-inline-start:20px}
     <button class="btn" id="themeBtn" type="button">🌙 ليلي</button>
   </div>
 </header>
+<nav class="amui-xnav" aria-label="مواقع عمرو مهدي">
+  <div class="amui-xnav-row">
+    <a class="amui-xnav-brand" href="https://amrmahdey3-dotcom.github.io/apps/">عمرو مهدي <span>• تطبيقات</span></a>
+    <span class="amui-xnav-sep" aria-hidden="true">|</span>
+    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/ccna-learn/">تعلم CCNA</a>
+    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/cv-builder-site/">باني السيرة الذاتية</a>
+    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/job-search/">البحث عن شغل</a>
+    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/hr-personnel/">شؤون الموظفين</a>
+    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/free-tools/">أدوات مجانية</a>
+    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/personal-portfolio/">الملف الشخصي</a>
+    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/apps-store/" aria-current="page">متجر التطبيقات</a>
+    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/English-Learn/">تعلم الإنجليزية</a>
+  </div>
+</nav>
 
 <main id="top">
 <section class="hero">
@@ -101,96 +279,30 @@ ul{padding-inline-start:20px}
       <a class="btn" href="https://amrmahdey3-dotcom.github.io/apps/" style="color:#fff;background:transparent;border-color:#fff">البوابة الرئيسية</a>
     </div>
     <div class="stats">
-      <div class="stat"><b>5</b><span>تطبيقات ومواقع جاهزة للتجربة</span></div>
+      <div class="stat"><b>12</b><span>منتجاً جاهزاً للتجربة: 4 تطبيقات + 8 مواقع</span></div>
       <div class="stat"><b>0</b><span>حساب مطلوب — افتح وجرّب على طول</span></div>
       <div class="stat"><b>100%</b><span>تعمل من المتصفح على الموبايل والكمبيوتر</span></div>
-      <div class="stat"><b>4</b><span>مواقع جديدة منشورة الآن</span></div>
+      <div class="stat"><b>8</b><span>مواقع مستقلة منشورة — كلها حية الآن</span></div>
     </div>
   </div>
 </section>
 
 <section id="apps">
   <div class="wrap">
-    <h2>📱 التطبيقات</h2>
-    <p class="lead">اختار التصنيف، أو تصفّح الكل. كل تطبيق له نسخة تجريبية تفتح من المتصفح مباشرة.</p>
-    <div class="filters" role="group" aria-label="تصفية التطبيقات حسب التصنيف">
+    <h2>📱 التطبيقات والمواقع</h2>
+    <p class="lead">اختار التصنيف، أو تصفّح الكل. كل منتج يفتح من المتصفح مباشرة — من غير حساب ولا تثبيت.</p>
+    <div class="filters" role="group" aria-label="تصفية المنتجات حسب التصنيف">
       <button class="filter-btn active" type="button" data-filter="all">الكل</button>
       <button class="filter-btn" type="button" data-filter="network">شبكات</button>
       <button class="filter-btn" type="button" data-filter="hr">HR</button>
       <button class="filter-btn" type="button" data-filter="jobs">شغل</button>
       <button class="filter-btn" type="button" data-filter="cv">سيرة ذاتية</button>
+      <button class="filter-btn" type="button" data-filter="learn">تعلّم</button>
+      <button class="filter-btn" type="button" data-filter="tools">أدوات ومواقع</button>
     </div>
-    <p class="empty" id="emptyMsg">لا توجد تطبيقات في هذا التصنيف حالياً.</p>
+    <p class="empty" id="emptyMsg">لا توجد منتجات في هذا التصنيف حالياً.</p>
     <div class="grid cols-2" id="appGrid">
-
-      <article class="card app-card" data-category="network">
-        <span class="tag">شبكات</span>
-        <h3><span>NetTools</span></h3>
-        <p class="desc">أدوات الشبكات والاستعداد لشهادة CCNA — كل ما تحتاجه للتدريب في مكان واحد.</p>
-        <ul>
-          <li>حاسبة Subnetting وتقسيم الشبكات</li>
-          <li>بنك أسئلة CCNA موثّق بالشرح</li>
-          <li>محاكي امتحان كامل بمؤقت ونتيجة</li>
-          <li>معامل عملية: VLAN و Routing وغيرها</li>
-        </ul>
-        <div class="demo"><a class="btn primary" href="https://amrmahdey3-dotcom.github.io/apps/nettools.html">جرّب النسخة التجريبية ←</a></div>
-      </article>
-
-      <article class="card app-card" data-category="hr">
-        <span class="tag">HR</span>
-        <h3><span>HR App</span> — تطبيق شؤون الموظفين</h3>
-        <p class="desc">إدارة شؤون الموظفين للمصانع والشركات — من الحضور لحد نهاية الخدمة.</p>
-        <ul>
-          <li>الحضور والانصراف والإجازات</li>
-          <li>المرتبات ونهاية الخدمة</li>
-          <li>وجبات رمضان وكشوفاتها اليومية</li>
-          <li>متابعة شؤون الموظفين والتأمينات</li>
-        </ul>
-        <div class="demo"><a class="btn primary" href="https://amrmahdey3-dotcom.github.io/apps/hr-application.html">جرّب النسخة التجريبية ←</a></div>
-      </article>
-
-      <article class="card app-card" data-category="jobs">
-        <span class="tag">شغل</span>
-        <h3><span>Job Hunt Hub</span></h3>
-        <p class="desc">مركز البحث عن شغل — نظّم تقديماتك ومقابلاتك وخلّي بحثك في مكان واحد.</p>
-        <ul>
-          <li>تتبّع التقديمات على الوظائف وحالتها</li>
-          <li>التحضير للمقابلات وأسئلتها</li>
-          <li>أدوات السيرة الذاتية داخل المركز</li>
-          <li>دليل مرتبات وسلّم وظيفي موثّق</li>
-        </ul>
-        <div class="demo"><a class="btn primary" href="https://amrmahdey3-dotcom.github.io/apps/job-hunt-hub.html">جرّب النسخة التجريبية ←</a></div>
-      </article>
-
-      <article class="card app-card" data-category="cv">
-        <span class="tag">سيرة ذاتية</span>
-        <h3><span>CV Builder</span> — باني السيرة الذاتية</h3>
-        <p class="desc">ابنِ سيرة ذاتية جاهزة لأنظمة التتبع (ATS) بالعربي والإنجليزي — في دقائق.</p>
-        <ul>
-          <li>باني موجّه في 5 خطوات بمعاينة حية</li>
-          <li>قوالب عمود واحد آمنة على ATS</li>
-          <li>فاحص كلمات مقابل إعلان الوظيفة</li>
-          <li>تصدير Word و PDF ونص عادي</li>
-        </ul>
-        <div class="demo">
-          <a class="btn primary" href="https://amrmahdey3-dotcom.github.io/apps/cv-builder.html">جرّب النسخة التجريبية ←</a>
-          <a class="btn" href="https://amrmahdey3-dotcom.github.io/cv-builder-site/">الموقع المستقل ←</a>
-        </div>
-      </article>
-
-      <article class="card app-card" data-category="network">
-        <span class="tag">شبكات</span>
-        <h3><span>CCNA Learn</span> — موقع تعلّم CCNA</h3>
-        <p class="desc">موقع مجاني لتعلّم CCNA 200-301 بالعربي — من الصفر لحد الامتحان.</p>
-        <ul>
-          <li>مسار تعلم مرتب في 6 مراحل</li>
-          <li>حاسبة Subnetting تفاعلية للتدريب</li>
-          <li>أسئلة تدريب سريعة مع الشرح</li>
-          <li>خطة دراسة 8 أسابيع ودليل مرتبات</li>
-        </ul>
-        <div class="demo"><a class="btn primary" href="https://amrmahdey3-dotcom.github.io/ccna-learn/">جرّب النسخة التجريبية ←</a></div>
-      </article>
-
+      <!-- البطاقات تُبنى من data/catalogue-v1.json عند التحميل (انظر السكربت بالأسفل). -->
     </div>
   </div>
 </section>
@@ -211,18 +323,11 @@ ul{padding-inline-start:20px}
 
 <section id="soon">
   <div class="wrap">
-    <h2>🆕 منشور الآن</h2>
-    <p class="lead">مواقع جديدة نُشرت مؤخراً — جرّبها مباشرة من المتصفح.</p>
+    <h2>🚀 قريباً</h2>
+    <p class="lead">مشروعان تحت التطوير الآن — تابع هذه الصفحة لتعرف الجديد أول بأول. لا روابط لهما بعد — أي رابط يظهر لاحقاً سيكون هنا أولاً.</p>
     <div class="grid cols-2">
-      <div class="card published"><span class="tag">منشور الآن</span><h3>موقع الأدوات المجانية</h3><p>مجموعة أدوات يومية مجانية تعمل من المتصفح — للشغل والدراسة والحياة اليومية.</p><div class="demo"><a class="btn primary" href="https://amrmahdey3-dotcom.github.io/free-tools/">افتح الموقع ←</a></div></div>
-      <div class="card published"><span class="tag">منشور الآن</span><h3>موقع البحث عن شغل</h3><p>موقع مستقل مخصص للبحث عن الوظائف — أدوات التقديم والمقابلات في مكان واحد.</p><div class="demo"><a class="btn primary" href="https://amrmahdey3-dotcom.github.io/job-search/">افتح الموقع ←</a></div></div>
-      <div class="card published"><span class="tag">منشور الآن</span><h3>موقع HR وشؤون الموظفين</h3><p>موقع مستقل لتطبيق شؤون الموظفين — الحضور والمرتبات والإجازات وقانون العمل.</p><div class="demo"><a class="btn primary" href="https://amrmahdey3-dotcom.github.io/hr-personnel/">افتح الموقع ←</a></div></div>
-      <div class="card published"><span class="tag">منشور الآن</span><h3>الموقع الشخصي — Portfolio</h3><p>الملف الشخصي الكامل لعمرو مهدي — الخبرة والمشاريع والسيرة الذاتية.</p><div class="demo"><a class="btn primary" href="https://amrmahdey3-dotcom.github.io/personal-portfolio/">افتح الموقع ←</a></div></div>
-    </div>
-    <h2 style="margin-top:28px">🚀 قريباً</h2>
-    <p class="lead">مشروع واحد تحت التطوير الآن — تابع هذه الصفحة لتعرف الجديد أول بأول.</p>
-    <div class="grid cols-2">
-      <div class="card soon"><span class="tag">قيد التطوير</span><h3>موقع تعلّم الإنجليزية</h3><p>موقع مستقل لتعلّم اللغة الإنجليزية — قيد التطوير الآن، وسيُنشر هنا فور جاهزيته.</p></div>
+      <div class="card soon"><span class="tag">قيد التخطيط</span><h3>محرك التقديم التلقائي — <span>Auto-Apply Engine</span></h3><p>نظام عمرو الخاص للتقديم على الوظائف: يبحث ويتتبع ويجهّز المسودات بنفسه — التقديم التلقائي فقط حيث يُسمح به، والردود بموافقته. ما زال في مرحلة التخطيط، وسيظهر أولاً داخل Job Hunt Hub.</p></div>
+      <div class="card soon"><span class="tag">قيد التحضير</span><h3>قناة يوتيوب «شبكات مع عمرو»</h3><p>شرح الشبكات وCCNA بالعربي — فيديو 8–10 دقائق كل أسبوع. أول فيديو: «إيه هو الـ Subnetting؟ شرح من الصفر» — قريباً. لا يوجد رابط للقناة بعد.</p></div>
     </div>
   </div>
 </section>
@@ -234,16 +339,36 @@ ul{padding-inline-start:20px}
       <div class="card"><h3>البوابة الرئيسية</h3><p>كل التطبيقات في مكان واحد.</p><p><a href="https://amrmahdey3-dotcom.github.io/apps/">افتح البوابة ←</a></p></div>
       <div class="card"><h3>GitHub</h3><p>مشاريع عمرو مهدي والمصادر المفتوحة.</p><p><a href="https://github.com/amrmahdey3-dotcom">github.com/amrmahdey3-dotcom ←</a></p></div>
       <div class="card"><h3>LinkedIn</h3><p>الملف المهني لعمرو مهدي.</p><p><a href="https://www.linkedin.com/in/amr-osama-mahdey-029868418">LinkedIn ←</a></p></div>
+      <div class="card"><h3>كل المواقع المستقلة</h3><p>روابط المواقع الثمانية في مكان واحد.</p><p><a href="https://amrmahdey3-dotcom.github.io/ccna-learn/">تعلّم CCNA ←</a> · <a href="https://amrmahdey3-dotcom.github.io/cv-builder-site/">باني السيرة الذاتية ←</a> · <a href="https://amrmahdey3-dotcom.github.io/job-search/">البحث عن شغل ←</a> · <a href="https://amrmahdey3-dotcom.github.io/hr-personnel/">شؤون الموظفين ←</a> · <a href="https://amrmahdey3-dotcom.github.io/free-tools/">الأدوات المجانية ←</a> · <a href="https://amrmahdey3-dotcom.github.io/English-Learn/">تعلّم الإنجليزية ←</a> · <a href="https://amrmahdey3-dotcom.github.io/personal-portfolio/">الملف الشخصي ←</a> · <a href="https://amrmahdey3-dotcom.github.io/apps-store/">متجر التطبيقات ←</a></p></div>
     </div>
   </div>
 </section>
 </main>
 
-<footer>
+
+<!-- Statistics (Amr Stats — anonymous visit counter). -->
+<section class="amr-stats-section" aria-label="الإحصائيات">
   <div class="wrap">
-    <p><b>Developed by Amr Mahdey</b></p>
-    <p>متجر تطبيقات عمرو مهدي — أدوات عملية مجانية للتجربة من المتصفح، من غير حساب ولا تثبيت.</p>
-    <p><a href="https://amrmahdey3-dotcom.github.io/apps/">amrmahdey3-dotcom.github.io/apps</a> · <a href="https://github.com/amrmahdey3-dotcom">GitHub</a> · <a href="https://www.linkedin.com/in/amr-osama-mahdey-029868418">LinkedIn</a></p>
+    <div data-amr-stats-all></div>
+  </div>
+</section>
+
+<footer class="amui-xfoot">
+  <div class="amui-xfoot-inner">
+    <div class="amui-xfoot-links">
+      <a href="https://amrmahdey3-dotcom.github.io/apps/">بوابة التطبيقات</a>
+      <a href="https://amrmahdey3-dotcom.github.io/ccna-learn/">تعلم CCNA</a>
+      <a href="https://amrmahdey3-dotcom.github.io/cv-builder-site/">باني السيرة الذاتية</a>
+      <a href="https://amrmahdey3-dotcom.github.io/job-search/">البحث عن شغل</a>
+      <a href="https://amrmahdey3-dotcom.github.io/hr-personnel/">شؤون الموظفين</a>
+      <a href="https://amrmahdey3-dotcom.github.io/free-tools/">أدوات مجانية</a>
+      <a href="https://amrmahdey3-dotcom.github.io/personal-portfolio/">الملف الشخصي</a>
+      <a href="https://amrmahdey3-dotcom.github.io/apps-store/">متجر التطبيقات</a>
+      <a href="https://amrmahdey3-dotcom.github.io/English-Learn/">تعلم الإنجليزية</a>
+      <a href="https://www.linkedin.com/in/amr-osama-mahdey-029868418">LinkedIn</a>
+      <a href="https://github.com/amrmahdey3-dotcom">GitHub</a>
+    </div>
+    <p class="amui-xfoot-credit"><b>Developed by Amr Mahdey</b></p>
   </div>
 </footer>
 
@@ -262,12 +387,122 @@ themeBtn.addEventListener('click',function(){
 });
 try{if(localStorage.getItem('apps-store-theme')==='dark'){applyTheme('dark');}}catch(e){}
 
+/* ---------- catalogue: rendered from data/catalogue-v1.json ----------
+   Names / URLs / status are the single source of truth:
+   data/catalogue-v1.json — byte-identical copy of
+   ~/workspace/websites/shared/data/catalogue-v1.json
+   (SHA-256 3afe01f5291a1bb194a4c3c19ef1f311a20ed8ed8ce44f813fe4b662f287ab01,
+   per ~/workspace/websites/shared/MANIFEST.md).
+   Card text (descriptions + bullets) and filter categories come from
+   ~/workspace/websites/research/store-additions.md (§2, §3.4) — the JSON
+   descriptions are NOT rendered verbatim: the catalogue's CCNA Learn
+   description carries the unresolved "2,198 questions" count, which the
+   research file (§4) forbids writing on a card until the count is settled.
+   No prices, no sale language, no purchase button anywhere. */
+var CATALOGUE_ORDER=['nettools','hr-app','job-hunt-hub','cv-builder','ccna-learn','job-search','hr-personnel','free-tools','personal-portfolio','english-learn','cv-builder-site','apps-store'];
+var CARD_META={
+  'nettools':{tag:'شبكات',cats:['network'],title:'<span>NetTools</span>',
+    desc:'أدوات الشبكات والاستعداد لشهادة CCNA — كل ما تحتاجه للتدريب في مكان واحد.',
+    bullets:['حاسبة Subnetting وتقسيم الشبكات','بنك أسئلة CCNA موثّق بالشرح','محاكي امتحان كامل بمؤقت ونتيجة','معامل عملية: VLAN و Routing وغيرها'],
+    btn:'جرّب النسخة التجريبية ←'},
+  'hr-app':{tag:'HR',cats:['hr'],title:'<span>HR App</span> — تطبيق شؤون الموظفين',
+    desc:'إدارة شؤون الموظفين للمصانع والشركات — من الحضور لحد نهاية الخدمة.',
+    bullets:['الحضور والانصراف والإجازات','المرتبات ونهاية الخدمة','وجبات رمضان وكشوفاتها اليومية','متابعة شؤون الموظفين والتأمينات'],
+    btn:'جرّب النسخة التجريبية ←'},
+  'job-hunt-hub':{tag:'شغل',cats:['jobs'],title:'<span>Job Hunt Hub</span>',
+    desc:'مركز البحث عن شغل — نظّم تقديماتك ومقابلاتك وخلّي بحثك في مكان واحد.',
+    bullets:['تتبّع التقديمات على الوظائف وحالتها','التحضير للمقابلات وأسئلتها','أدوات السيرة الذاتية داخل المركز','دليل مرتبات وسلّم وظيفي موثّق'],
+    btn:'جرّب النسخة التجريبية ←'},
+  'cv-builder':{tag:'سيرة ذاتية',cats:['cv'],title:'<span>CV Builder</span> — باني السيرة الذاتية',
+    desc:'ابنِ سيرة ذاتية جاهزة لأنظمة التتبع (ATS) بالعربي والإنجليزي — في دقائق.',
+    bullets:['باني موجّه في 5 خطوات بمعاينة حية','قوالب عمود واحد آمنة على ATS','فاحص كلمات مقابل إعلان الوظيفة','تصدير Word و PDF ونص عادي'],
+    btn:'جرّب النسخة التجريبية ←',
+    extra:[{label:'الموقع المستقل ←',url:'https://amrmahdey3-dotcom.github.io/cv-builder-site/'}]},
+  'ccna-learn':{tag:'شبكات',cats:['network','learn'],title:'<span>CCNA Learn</span> — موقع تعلّم CCNA',
+    desc:'موقع مجاني لتعلّم CCNA 200-301 بالعربي — من الصفر لحد الامتحان.',
+    bullets:['مسار تعلم مرتب في 6 مراحل','حاسبة Subnetting تفاعلية للتدريب','أسئلة تدريب سريعة مع الشرح','خطة دراسة 8 أسابيع ودليل مرتبات'],
+    btn:'افتح الموقع ←'},
+  'job-search':{tag:'شغل',cats:['jobs'],title:'موقع البحث عن شغل',
+    desc:'موقع مستقل مخصص للبحث عن الوظائف — أدوات التقديم والمقابلات في مكان واحد.',
+    bullets:['متتبع تقديمات بعدّادات الحالات','جداول مرتبات مصر والخليج','أسئلة مقابلات بإجاباتها','دليل منصات البحث عن شغل'],
+    btn:'افتح الموقع ←'},
+  'hr-personnel':{tag:'HR',cats:['hr'],title:'موقع HR وشؤون الموظفين',
+    desc:'موقع مستقل لتطبيق شؤون الموظفين — الحضور والمرتبات والإجازات وقانون العمل.',
+    bullets:['أساسيات قانون العمل 14 لسنة 2025','دليل إجازات تفاعلي','حاسبة مكافأة نهاية الخدمة','أداة عدّ وجبات رمضان اليومية','قائمة ملف الموظف'],
+    btn:'افتح الموقع ←'},
+  'free-tools':{tag:'أدوات ومواقع',cats:['tools'],title:'موقع الأدوات المجانية',
+    desc:'مجموعة أدوات يومية مجانية تعمل من المتصفح — للشغل والدراسة والحياة اليومية.',
+    bullets:['حاسبة Subnetting','سلّم المرتبات','حاسبة نهاية الخدمة','محوّلات وحدات','مولّد كلمات مرور','جدول CIDR'],
+    btn:'افتح الموقع ←'},
+  'personal-portfolio':{tag:'أدوات ومواقع',cats:['tools'],title:'الموقع الشخصي — <span>Portfolio</span>',
+    desc:'الملف الشخصي الكامل لعمرو مهدي — الخبرة والمشاريع والسيرة الذاتية.',
+    bullets:['الخط الزمني للخبرة من 2017 حتى اليوم','المهارات بصراحة كاملة','كل المشاريع في مكان واحد','قناة يوتيوب «شبكات مع عمرو»'],
+    btn:'افتح الموقع ←'},
+  'english-learn':{tag:'تعلّم',cats:['learn'],title:'موقع تعلّم الإنجليزية — <span>English Learn</span>',
+    desc:'موقع مستقل لتعلّم اللغة الإنجليزية — كله بالإنجليزية مع زر «عربي» يقلب الصفحة كلها للعربية، ولجميع المستويات: مبتدئ ومتوسط ومتقدم.',
+    bullets:['302 كلمة و210 جمل، منها 100 جملة شغل وتقنية معلومات','8 قواعد نحوية','تدريب يومي واختباران'],
+    btn:'افتح الموقع ←'},
+  'cv-builder-site':{tag:'سيرة ذاتية',cats:['cv'],title:'باني السيرة الذاتية — الموقع المستقل',
+    desc:'ابنِ سيرة ذاتية جاهزة لأنظمة التتبع (ATS) في 5 خطوات، بالعربي، ومجاناً — نسخة الموقع المستقل من التطبيق.',
+    bullets:null,
+    btn:'افتح الموقع ←'},
+  'apps-store':{tag:'أدوات ومواقع',cats:['tools'],title:'متجر التطبيقات — هذا المتجر',
+    desc:'أنت هنا الآن — هذا المتجر: كل التطبيقات والمواقع في مكان واحد، جرّبها كلها مجاناً من المتصفح.',
+    bullets:null,
+    btn:'افتح المتجر ←'}
+};
+function buildCard(p){
+  var m=CARD_META[p.id];
+  if(!m){return null;}
+  var url=p.demoUrl||p.url;
+  if(!url){return null;}
+  var art=document.createElement('article');
+  art.className='card app-card';
+  art.setAttribute('data-category',m.cats.join(' '));
+  var html='<span class="tag">'+m.tag+'</span><h3>'+m.title+'</h3><p class="desc">'+m.desc+'</p>';
+  if(m.bullets&&m.bullets.length){
+    html+='<ul>'+m.bullets.map(function(b){return '<li>'+b+'</li>';}).join('')+'</ul>';
+  }
+  html+='<div class="demo"><a class="btn primary" href="'+url+'">'+m.btn+'</a>';
+  (m.extra||[]).forEach(function(l){
+    html+='<a class="btn" href="'+l.url+'">'+l.label+'</a>';
+  });
+  html+='</div>';
+  art.innerHTML=html;
+  return art;
+}
+fetch('data/catalogue-v1.json').then(function(r){
+  if(!r.ok){throw new Error('catalogue HTTP '+r.status);}
+  return r.json();
+}).then(function(data){
+  var items={};
+  (data.apps||[]).concat(data.sites||[]).forEach(function(p){items[p.id]=p;});
+  var grid=document.getElementById('appGrid');
+  var built=0;
+  CATALOGUE_ORDER.forEach(function(id){
+    var p=items[id];
+    if(!p||p.status!=='live'){return;}
+    var card=buildCard(p);
+    if(card){grid.appendChild(card);built++;}
+  });
+  if(built===0){
+    var msg=document.getElementById('emptyMsg');
+    msg.textContent='تعذّر تحميل الكتالوج — أعد تحميل الصفحة.';
+    msg.style.display='block';
+  }
+}).catch(function(){
+  var msg=document.getElementById('emptyMsg');
+  msg.textContent='تعذّر تحميل الكتالوج — أعد تحميل الصفحة.';
+  msg.style.display='block';
+});
+
 /* ---------- filter ---------- */
 function filterApps(category){
   var cards=document.querySelectorAll('#appGrid .app-card');
   var visible=0;
   cards.forEach(function(card){
-    var show=(category==='all'||card.getAttribute('data-category')===category);
+    var cats=(card.getAttribute('data-category')||'').split(' ');
+    var show=(category==='all'||cats.indexOf(category)!==-1);
     card.style.display=show?'':'none';
     if(show){visible++;}
   });
@@ -280,6 +515,460 @@ function filterApps(category){
 document.querySelectorAll('.filter-btn').forEach(function(btn){
   btn.addEventListener('click',function(){filterApps(btn.getAttribute('data-filter'));});
 });
+</script>
+<script>
+/* Firebase config — Amr Mahdey Apps (stats only; loaded on demand by the Amr Stats snippet). */
+var FB_CONFIG = {apiKey: '<redacted>', authDomain: 'amr-mahdey-apps.firebaseapp.com', projectId: 'amr-mahdey-apps', storageBucket: 'amr-mahdey-apps.firebasestorage.app', messagingSenderId: '95599769424', appId: '1:95599769424:web:de0ec19dfe272e9e1bde55', measurementId: 'G-TYVZG08KG7'};
+</script>
+<script>
+/* ============ Amr Mahdey Stats — anonymous visit counter + dashboard ============
+   CANONICAL SNIPPET v2.1 — inline this whole block into every app and site file.
+   Worker replaces appsstore and 'ar' only ('en' for apps, 'ar' for sites).
+   App IDs: nettools | hub | hr | cvbuilder | english | portal |
+            ccna | cvsite | jobsearch | hrpersonnel | freetools | portfolio |
+            appsstore | englishsite
+   LAYOUT (v2): matches the preview mockup "معاينة لوحة الإحصائيات"
+   (artifact m-yn-lwh-l-hsy-yt) — navy/gold, Arabic RTL: 4 cards
+   (total visits / today's visits / unique visitors / regions count),
+   bar chart (last 7 days), regions list with relative bars, regions-in-Egypt
+   block, per-app breakdown, age-brackets section in its natural empty state
+   with explanation. Mockup numbers were illustrative only; this dashboard
+   shows REAL data from the counter below — never invented numbers.
+   HONEST DEFINITIONS (do not change):
+   - Total / today's visits: cloud totals when readable, else local loads.
+   - Unique visitors: UNIQUE DEVICES TODAY from the cloud day document
+     (the counter dedupes one device once per day per app). Local-only the
+     card shows "–" + the uniqueNeedCloud note — a local count cannot know
+     other devices. Never show local loads as "unique visitors".
+   - Regions count: number of distinct timezones seen (approximate regions).
+     Region is an APPROXIMATION from device timezone + language — labelled
+     as such, never an exact country.
+   - Regions-in-Egypt: only the Cairo-timezone count can be shown; a
+     governorate breakdown is NOT available from timezone data (note says so).
+   - Age: NEVER collected, NEVER invented. The age section shows the 5
+     brackets with empty bars + the explanation note until Firebase Analytics
+     reports brackets (only once traffic is high enough).
+   RULES (do not break):
+   - ZERO network at page load. No fetch, no script injection, no console
+     output of any kind at load. Counting is local-only at load.
+   - Cloud (Firestore) + Firebase Analytics load ONLY on first user
+     interaction (pointerdown / keydown / scroll, once per load) or when the
+     Stats panel / Account panel opens. On a blocked network that attempt
+     costs 1 console error (Chromium logs any failed fetch — round-32
+     precedent, same as the Account panel); in production (online visitors)
+     it costs nothing. Never attempt twice in one load.
+   - Anonymous only: no IP, no identifiers, no personal data.
+   - All failures silent (try/catch everywhere, no console.* calls).
+   - localStorage key: amr-stats-v1 (shared per origin across all apps/sites).
+   - Firestore (only when reachable AND the stats rules are applied in the
+     console): stats-v1/{appId} {totalVisits, regions, updatedAt} and
+     stats-v1/{appId}/days/{YYYY-MM-DD} {visits, regions}. Cloud counts one
+     device once per day per app (local dedupe flag). If the rules are not
+     applied yet, writes are denied silently and the dashboard stays local.
+   - Firebase Analytics: only if FB_CONFIG.measurementId is set (Amr enables
+     Analytics in the console and gives the ID). Otherwise the dashboard
+     shows the analyticsOff note. No measurementId => no analytics fetch.
+   ========================================================================== */
+(function () {
+  var APP_ID = 'appsstore';
+  var DEFAULT_LANG = 'ar';
+  var LS_KEY = 'amr-stats-v1';
+  var SDK = 'https://www.gstatic.com/firebasejs/10.12.2/';
+  var cloudAttempted = false, cloudReady = false, analyticsDone = false;
+  var memFallback = null;
+  var cloudCache = null, cloudWeekCache = null;
+
+  var STRINGS = {
+    ar: { statsTitle: 'الإحصائيات', totalVisits: 'إجمالي الزيارات', todayVisits: 'زيارات اليوم', uniqueVisitors: 'زوار مميزون', regionsCount: 'عدد المناطق', daysVisited: 'أيام الزيارة', region: 'المنطقة (تقريبية)', thisDevice: 'هذا الجهاز', allDevices: 'كل الأجهزة', last7Days: 'زيارات آخر 7 أيام', ageTitle: 'الفئات العمرية', egyptRegions: 'مناطق في مصر', cairoLabel: 'القاهرة (توقيت)', egyptNote: 'التفصيل حسب المحافظة غير متاح — توقيت الجهاز وحده لا يحدد المحافظة.', uniqueNeedCloud: 'تظهر مع بيانات السحابة.', cloudUnavailable: 'بيانات السحابة غير متاحة حالياً — تُعرض بيانات هذا الجهاز فقط.', analyticsOff: 'تحليلات Firebase غير مفعّلة بعد — فعّل Analytics من الكونسول وأضف measurementId.', ageNote: 'الفئات العمرية (18-24، 25-34...) تأتي من Firebase Analytics فقط عندما يكون عدد الزوار كبيراً بما يكفي، وستكون فارغة في البداية. لا نعرف سن أي زائر.', refresh: 'تحديث من السحابة', noVisitsYet: 'لا توجد زيارات مسجلة بعد على هذا الجهاز.', visits: 'زيارة', cloudNote: 'العدّاد السحابي يعدّ جهازاً واحداً مرة واحدة في اليوم لكل تطبيق.' },
+    en: { statsTitle: 'Statistics', totalVisits: 'Total visits', todayVisits: "Today's visits", uniqueVisitors: 'Unique visitors', regionsCount: 'Regions', daysVisited: 'Days visited', region: 'Region (approximate)', thisDevice: 'This device', allDevices: 'All devices', last7Days: 'Visits — last 7 days', ageTitle: 'Age brackets', egyptRegions: 'Regions in Egypt', cairoLabel: 'Cairo (timezone)', egyptNote: 'Breakdown by governorate is not available — device timezone alone does not identify the governorate.', uniqueNeedCloud: 'Shown with cloud data.', cloudUnavailable: 'Cloud data unavailable right now — showing this device only.', analyticsOff: 'Firebase Analytics is not enabled yet — enable Analytics in the console and add the measurementId.', ageNote: 'Age brackets (18-24, 25-34...) come from Firebase Analytics only once traffic is high enough, and will be empty at first. We never know any visitor\'s age.', refresh: 'Refresh from cloud', noVisitsYet: 'No visits recorded on this device yet.', visits: 'visits', cloudNote: 'The cloud counter counts one device once per day per app.' },
+    fr: { statsTitle: 'Statistiques', totalVisits: 'Visites totales', todayVisits: 'Visites du jour', uniqueVisitors: 'Visiteurs uniques', regionsCount: 'Régions', daysVisited: 'Jours visités', region: 'Région (approximative)', thisDevice: 'Cet appareil', allDevices: 'Tous les appareils', last7Days: 'Visites — 7 derniers jours', ageTitle: 'Tranches d\'âge', egyptRegions: 'Régions en Égypte', cairoLabel: 'Le Caire (fuseau horaire)', egyptNote: 'Le détail par gouvernorat n\'est pas disponible — le fuseau horaire seul ne l\'identifie pas.', uniqueNeedCloud: 'Affiché avec les données cloud.', cloudUnavailable: 'Données cloud indisponibles — cet appareil uniquement.', analyticsOff: 'Firebase Analytics n\'est pas encore activé — activez Analytics dans la console et ajoutez le measurementId.', ageNote: 'Les tranches d\'âge (18-24, 25-34...) proviennent de Firebase Analytics uniquement lorsque le trafic est suffisant, et seront vides au début. Nous ne connaissons l\'âge d\'aucun visiteur.', refresh: 'Actualiser depuis le cloud', noVisitsYet: 'Aucune visite enregistrée sur cet appareil.', visits: 'visites', cloudNote: 'Le compteur cloud compte un appareil une fois par jour par application.' },
+    it: { statsTitle: 'Statistiche', totalVisits: 'Visite totali', todayVisits: 'Visite di oggi', uniqueVisitors: 'Visitatori unici', regionsCount: 'Regioni', daysVisited: 'Giorni visitati', region: 'Regione (approssimativa)', thisDevice: 'Questo dispositivo', allDevices: 'Tutti i dispositivi', last7Days: 'Visite — ultimi 7 giorni', ageTitle: 'Fasce d\'età', egyptRegions: 'Regioni in Egitto', cairoLabel: 'Il Cairo (fuso orario)', egyptNote: 'Il dettaglio per governatorato non è disponibile — il fuso orario da solo non lo identifica.', uniqueNeedCloud: 'Mostrato con i dati cloud.', cloudUnavailable: 'Dati cloud non disponibili — solo questo dispositivo.', analyticsOff: 'Firebase Analytics non è ancora attivo — attivalo dalla console e aggiungi il measurementId.', ageNote: 'Le fasce d\'età (18-24, 25-34...) provengono da Firebase Analytics solo quando il traffico è sufficiente, e all\'inizio saranno vuote. Non conosciamo l\'età di nessun visitatore.', refresh: 'Aggiorna dal cloud', noVisitsYet: 'Nessuna visita registrata su questo dispositivo.', visits: 'visite', cloudNote: 'Il contatore cloud conta un dispositivo una volta al giorno per app.' },
+    es: { statsTitle: 'Estadísticas', totalVisits: 'Visitas totales', todayVisits: 'Visitas de hoy', uniqueVisitors: 'Visitantes únicos', regionsCount: 'Regiones', daysVisited: 'Días visitados', region: 'Región (aproximada)', thisDevice: 'Este dispositivo', allDevices: 'Todos los dispositivos', last7Days: 'Visitas — últimos 7 días', ageTitle: 'Grupos de edad', egyptRegions: 'Regiones en Egipto', cairoLabel: 'El Cairo (zona horaria)', egyptNote: 'El desglose por gobernación no está disponible — la zona horaria por sí sola no la identifica.', uniqueNeedCloud: 'Se muestra con los datos en la nube.', cloudUnavailable: 'Datos en la nube no disponibles — solo este dispositivo.', analyticsOff: 'Firebase Analytics aún no está activado — actívalo en la consola y añade el measurementId.', ageNote: 'Los grupos de edad (18-24, 25-34...) provienen de Firebase Analytics solo cuando el tráfico es suficiente, y estarán vacíos al principio. Nunca conocemos la edad de ningún visitante.', refresh: 'Actualizar desde la nube', noVisitsYet: 'Aún no hay visitas registradas en este dispositivo.', visits: 'visitas', cloudNote: 'El contador en la nube cuenta un dispositivo una vez al día por aplicación.' },
+    de: { statsTitle: 'Statistiken', totalVisits: 'Besuche gesamt', todayVisits: 'Besuche heute', uniqueVisitors: 'Einzelbesucher', regionsCount: 'Regionen', daysVisited: 'Besuchte Tage', region: 'Region (ungefähr)', thisDevice: 'Dieses Gerät', allDevices: 'Alle Geräte', last7Days: 'Besuche — letzte 7 Tage', ageTitle: 'Altersgruppen', egyptRegions: 'Regionen in Ägypten', cairoLabel: 'Kairo (Zeitzone)', egyptNote: 'Aufschlüsselung nach Gouvernorat nicht verfügbar — die Zeitzone allein identifiziert es nicht.', uniqueNeedCloud: 'Wird mit Cloud-Daten angezeigt.', cloudUnavailable: 'Cloud-Daten derzeit nicht verfügbar — nur dieses Gerät.', analyticsOff: 'Firebase Analytics ist noch nicht aktiviert — aktiviere Analytics in der Konsole und füge die measurementId hinzu.', ageNote: 'Altersgruppen (18-24, 25-34...) stammen nur aus Firebase Analytics, sobald der Traffic hoch genug ist, und sind anfangs leer. Wir kennen das Alter keines Besuchers.', refresh: 'Aus der Cloud aktualisieren', noVisitsYet: 'Noch keine Besuche auf diesem Gerät.', visits: 'Besuche', cloudNote: 'Der Cloud-Zähler zählt ein Gerät einmal pro Tag pro App.' },
+    tr: { statsTitle: 'İstatistikler', totalVisits: 'Toplam ziyaret', todayVisits: 'Bugünkü ziyaretler', uniqueVisitors: 'Benzersiz ziyaretçi', regionsCount: 'Bölgeler', daysVisited: 'Ziyaret edilen günler', region: 'Bölge (yaklaşık)', thisDevice: 'Bu cihaz', allDevices: 'Tüm cihazlar', last7Days: 'Ziyaretler — son 7 gün', ageTitle: 'Yaş aralıkları', egyptRegions: 'Mısır\'daki bölgeler', cairoLabel: 'Kahire (saat dilimi)', egyptNote: 'İllere göre ayrım mevcut değil — cihaz saat dilimi tek başına ili belirlemez.', uniqueNeedCloud: 'Bulut verileriyle gösterilir.', cloudUnavailable: 'Bulut verileri şu anda yok — yalnızca bu cihaz.', analyticsOff: 'Firebase Analytics henüz etkin değil — konsoldan Analytics\'i etkinleştirip measurementId ekleyin.', ageNote: 'Yaş aralıkları (18-24, 25-34...) yalnızca trafik yeterli olduğunda Firebase Analytics\'ten gelir ve başlangıçta boş olur. Hiçbir ziyaretçinin yaşını bilmiyoruz.', refresh: 'Buluttan yenile', noVisitsYet: 'Bu cihazda henüz ziyaret kaydedilmedi.', visits: 'ziyaret', cloudNote: 'Bulut sayacı, uygulama başına günde bir kez bir cihaz sayar.' }
+  };
+  var AGE_BRACKETS = ['18-24', '25-34', '35-44', '45-54', '55+'];
+  var APP_NAMES = { nettools: 'NetTools', hub: 'Job Hunt Hub', hr: 'HR', cvbuilder: 'CV Builder', english: 'English', portal: 'Portal', ccna: 'CCNA', cvsite: 'CV Builder site', jobsearch: 'Job Search', hrpersonnel: 'HR Personnel', freetools: 'Free Tools', portfolio: 'Portfolio', appsstore: 'Apps Store', englishsite: 'English Learn' };
+  var APP_IDS = ['nettools', 'hub', 'hr', 'cvbuilder', 'english', 'portal', 'ccna', 'cvsite', 'jobsearch', 'hrpersonnel', 'freetools', 'portfolio', 'appsstore', 'englishsite'];
+
+  function lang() {
+    try {
+      var l = localStorage.getItem('amr-lang-v1') || document.documentElement.lang || DEFAULT_LANG || 'ar';
+      l = String(l).toLowerCase().slice(0, 2);
+      return STRINGS[l] ? l : (DEFAULT_LANG === 'ar' ? 'ar' : 'en');
+    } catch (e) { return DEFAULT_LANG === 'ar' ? 'ar' : 'en'; }
+  }
+  function t(k) { var l = lang(); return (STRINGS[l] && STRINGS[l][k]) || STRINGS.en[k] || STRINGS.ar[k] || k; }
+  function esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function todayStr() { try { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); } catch (e) { return 'unknown'; } }
+  function lastNDays(n) {
+    var out = [];
+    try {
+      var d = new Date();
+      for (var i = n - 1; i >= 0; i--) {
+        var x = new Date(d.getFullYear(), d.getMonth(), d.getDate() - i);
+        out.push(x.getFullYear() + '-' + ('0' + (x.getMonth() + 1)).slice(-2) + '-' + ('0' + x.getDate()).slice(-2));
+      }
+    } catch (e) {}
+    return out;
+  }
+  function regionInfo() {
+    var tz = 'unknown', lg = 'unknown';
+    try { tz = (Intl.DateTimeFormat().resolvedOptions().timeZone) || 'unknown'; } catch (e) {}
+    try { lg = navigator.language || 'unknown'; } catch (e) {}
+    return { tz: tz, lang: lg, key: String(tz).replace(/[^A-Za-z0-9]/g, '_') };
+  }
+
+  function loadStore() {
+    try { var raw = localStorage.getItem(LS_KEY); if (raw) { var o = JSON.parse(raw); if (o && typeof o === 'object') return o; } } catch (e) {}
+    if (memFallback) return memFallback;
+    memFallback = { apps: {}, cloud: {} };
+    return memFallback;
+  }
+  function saveStore(o) {
+    try { localStorage.setItem(LS_KEY, JSON.stringify(o)); } catch (e) { memFallback = o; }
+  }
+  function appStore(o) {
+    if (!o.apps) o.apps = {};
+    if (!o.apps[APP_ID]) o.apps[APP_ID] = { total: 0, days: {}, regions: {} };
+    var a = o.apps[APP_ID];
+    if (typeof a.total !== 'number') a.total = 0;
+    if (!a.days) a.days = {};
+    if (!a.regions) a.regions = {};
+    return a;
+  }
+
+  /* Local counting — runs at load, no network. */
+  function recordLoad() {
+    try {
+      var o = loadStore(), a = appStore(o), r = regionInfo(), d = todayStr();
+      a.total += 1;
+      a.days[d] = (a.days[d] || 0) + 1;
+      a.regions[r.tz] = (a.regions[r.tz] || 0) + 1;
+      saveStore(o);
+    } catch (e) {}
+  }
+
+  function localStats() {
+    try {
+      var o = loadStore(), a = appStore(o), d = todayStr();
+      var days = Object.keys(a.days || {}).length;
+      var regions = [];
+      for (var k in a.regions) regions.push([k, a.regions[k]]);
+      regions.sort(function (x, y) { return y[1] - x[1]; });
+      return { total: a.total || 0, today: (a.days[d] || 0), days: days, regions: regions, daysMap: a.days || {} };
+    } catch (e) { return { total: 0, today: 0, days: 0, regions: [], daysMap: {} }; }
+  }
+
+  /* ---------- Cloud (on demand only) ---------- */
+  function fbConfig() {
+    try {
+      if (typeof FB_CONFIG !== 'undefined' && FB_CONFIG && FB_CONFIG.projectId) return FB_CONFIG;
+    } catch (e) {}
+    return { apiKey: '<redacted>', authDomain: 'amr-mahdey-apps.firebaseapp.com', projectId: 'amr-mahdey-apps', storageBucket: 'amr-mahdey-apps.firebasestorage.app', messagingSenderId: '95599769424', appId: '1:95599769424:web:de0ec19dfe272e9e1bde55', measurementId: 'G-TYVZG08KG7' };
+  }
+  function measurementId() { try { var c = fbConfig(); return c.measurementId || ''; } catch (e) { return ''; } }
+
+  function loadScript(src, next) {
+    try {
+      var s = document.createElement('script');
+      s.src = src;
+      s.onload = function () { next(true); };
+      s.onerror = function () { next(false); };
+      document.head.appendChild(s);
+    } catch (e) { next(false); }
+  }
+  function ensureFirebase(done) {
+    try {
+      if (typeof firebase !== 'undefined' && firebase && firebase.apps && firebase.apps.length) { done(true); return; }
+      if (typeof fbLoadCloud === 'function') { try { fbLoadCloud(function (ok) { done(!!ok); }); return; } catch (e) {} }
+      /* Own minimal loader (files without fbLoadCloud): probe first so a
+         blocked network fails silently without creating <script> tags. */
+      var sig = (typeof AbortSignal !== 'undefined' && AbortSignal.timeout) ? AbortSignal.timeout(5000) : undefined;
+      var cfg = fbConfig();
+      fetch(SDK + 'firebase-app-compat.js', { method: 'GET', mode: 'no-cors', signal: sig }).then(function () {
+        loadScript(SDK + 'firebase-app-compat.js', function (ok1) {
+          if (!ok1) { done(false); return; }
+          loadScript(SDK + 'firebase-auth-compat.js', function (ok2) {
+            if (!ok2) { done(false); return; }
+            loadScript(SDK + 'firebase-firestore-compat.js', function (ok3) {
+              if (!ok3) { done(false); return; }
+              try {
+                if (!firebase.apps.length) firebase.initializeApp(cfg);
+                if (typeof fbInit === 'function') { try { fbInit(); } catch (e) {} }
+                done(true);
+              } catch (e) { done(false); }
+            });
+          });
+        });
+      }).catch(function () { done(false); });
+    } catch (e) { done(false); }
+  }
+  function ensureAnalytics() {
+    if (analyticsDone) return;
+    analyticsDone = true;
+    try {
+      if (!measurementId()) return;
+      if (typeof firebase === 'undefined' || !firebase || !firebase.apps || !firebase.apps.length) return;
+      if (typeof firebase.analytics === 'function') {
+        try { firebase.analytics(); firebase.analytics().logEvent('page_view', { app: APP_ID }); } catch (e) {}
+        return;
+      }
+      loadScript(SDK + 'firebase-analytics-compat.js', function (ok) {
+        try { if (ok && typeof firebase.analytics === 'function') { firebase.analytics(); firebase.analytics().logEvent('page_view', { app: APP_ID }); } } catch (e) {}
+      });
+    } catch (e) {}
+  }
+
+  function syncCloudVisit() {
+    try {
+      if (typeof firebase === 'undefined' || !firebase || !firebase.apps || !firebase.apps.length) return;
+      var o = loadStore();
+      if (!o.cloud) o.cloud = {};
+      var d = todayStr();
+      if (o.cloud[APP_ID] === d) return; /* already counted this device today */
+      var db = firebase.firestore();
+      var inc = firebase.firestore.FieldValue.increment(1);
+      var ts = firebase.firestore.FieldValue.serverTimestamp();
+      var r = regionInfo();
+      var rollup = { totalVisits: inc, updatedAt: ts };
+      rollup['regions.' + r.key] = inc;
+      var day = { visits: inc };
+      day['regions.' + r.key] = inc;
+      var b = db.batch();
+      b.set(db.collection('stats-v1').doc(APP_ID), rollup, { merge: true });
+      b.set(db.collection('stats-v1').doc(APP_ID).collection('days').doc(d), day, { merge: true });
+      b.commit().then(function () {
+        try { o.cloud[APP_ID] = d; saveStore(o); } catch (e) {}
+        try { renderAll(); } catch (e) {}
+      }).catch(function () { /* rules not applied / offline: stay local-only, silent */ });
+    } catch (e) {}
+  }
+
+  function readCloud(cb) {
+    try {
+      if (typeof firebase === 'undefined' || !firebase || !firebase.apps || !firebase.apps.length) { cb(null); return; }
+      var db = firebase.firestore();
+      var d = todayStr();
+      db.collection('stats-v1').doc(APP_ID).get().then(function (snap) {
+        var roll = snap && snap.exists ? snap.data() : null;
+        db.collection('stats-v1').doc(APP_ID).collection('days').doc(d).get().then(function (dsnap) {
+          var day = dsnap && dsnap.exists ? dsnap.data() : null;
+          cb({ total: roll && typeof roll.totalVisits === 'number' ? roll.totalVisits : 0, today: day && typeof day.visits === 'number' ? day.visits : 0, regions: roll && roll.regions ? roll.regions : {}, hasData: !!(roll || day) });
+        }).catch(function () { cb(roll ? { total: roll.totalVisits || 0, today: 0, regions: roll.regions || {}, hasData: true } : null); });
+      }).catch(function () { cb(null); });
+    } catch (e) { cb(null); }
+  }
+  function readCloudWeek(cb) {
+    try {
+      if (typeof firebase === 'undefined' || !firebase || !firebase.apps || !firebase.apps.length) { cb(null); return; }
+      var db = firebase.firestore();
+      var days = lastNDays(7);
+      var col = db.collection('stats-v1').doc(APP_ID).collection('days');
+      var jobs = days.map(function (dd) { return col.doc(dd).get(); });
+      Promise.all(jobs).then(function (snaps) {
+        var vals = [], any = false;
+        for (var i = 0; i < snaps.length; i++) {
+          var v = 0;
+          try { if (snaps[i] && snaps[i].exists && typeof snaps[i].data().visits === 'number') { v = snaps[i].data().visits; any = true; } } catch (e) {}
+          vals.push(v);
+        }
+        cb(any ? { days: days, values: vals } : null);
+      }).catch(function () { cb(null); });
+    } catch (e) { cb(null); }
+  }
+
+  function cloudNow() {
+    if (cloudAttempted) { try { renderAll(); } catch (e) {} return; }
+    cloudAttempted = true;
+    try {
+      ensureFirebase(function (ok) {
+        try {
+          if (ok) {
+            cloudReady = true; ensureAnalytics(); syncCloudVisit();
+            readCloud(function (c) { try { cloudCache = c; renderAll(); } catch (e) {} });
+            readCloudWeek(function (w) { try { cloudWeekCache = w; renderAll(); } catch (e) {} });
+          } else { try { renderAll(); } catch (e) {} }
+        } catch (e) {}
+      });
+    } catch (e) {}
+  }
+
+  /* ---------- Dashboard rendering (mockup layout) ---------- */
+  function statCard(label, val, sub) {
+    return '<div class="amr-stats-card"><div class="amr-stats-num">' + esc(val) + '</div><div class="amr-stats-lbl">' + esc(label) + '</div>' + (sub ? '<div class="amr-stats-sub">' + esc(sub) + '</div>' : '') + '</div>';
+  }
+  function barRows(items, maxVal) {
+    /* items: [[label, value]] — relative bars, value labels. */
+    if (!items || !items.length) return '<p class="amr-stats-empty">' + esc(t('noVisitsYet')) + '</p>';
+    var max = maxVal || 0;
+    for (var i = 0; i < items.length; i++) if (items[i][1] > max) max = items[i][1];
+    if (max <= 0) max = 1;
+    var h = '<ul class="amr-stats-bars">';
+    for (var j = 0; j < items.length; j++) {
+      var w = Math.round((items[j][1] / max) * 100);
+      h += '<li><span class="amr-stats-bar-lbl">' + esc(items[j][0]) + '</span><span class="amr-stats-bar-track"><span class="amr-stats-bar-fill" style="width:' + w + '%"></span></span><b>' + items[j][1] + '</b></li>';
+    }
+    return h + '</ul>';
+  }
+  function chartHtml(L) {
+    var days = lastNDays(7);
+    var vals = [], srcLocal = true;
+    if (cloudWeekCache && cloudWeekCache.values) { vals = cloudWeekCache.values; srcLocal = false; }
+    else { for (var i = 0; i < days.length; i++) vals.push((L.daysMap[days[i]] || 0)); }
+    var max = 0;
+    for (var j = 0; j < vals.length; j++) if (vals[j] > max) max = vals[j];
+    if (max <= 0) max = 1;
+    var h = '<h4>' + esc(t('last7Days')) + ' <span class="amr-stats-sub">(' + esc(srcLocal ? t('thisDevice') : t('allDevices')) + ')</span></h4><div class="amr-stats-chart">';
+    for (var k = 0; k < days.length; k++) {
+      var pct = Math.round((vals[k] / max) * 100);
+      h += '<div class="amr-stats-chart-col"><span class="amr-stats-chart-val">' + vals[k] + '</span><span class="amr-stats-chart-bar" style="height:' + Math.max(pct, 2) + '%"></span><span class="amr-stats-chart-lbl">' + esc(days[k].slice(5)) + '</span></div>';
+    }
+    return h + '</div>';
+  }
+  function ageHtml() {
+    var h = '<h4>' + esc(t('ageTitle')) + '</h4><ul class="amr-stats-agebars">';
+    for (var i = 0; i < AGE_BRACKETS.length; i++) {
+      h += '<li><span class="amr-stats-bar-lbl">' + esc(AGE_BRACKETS[i]) + '</span><span class="amr-stats-bar-track"><span class="amr-stats-bar-fill" style="width:0%"></span></span><b>–</b></li>';
+    }
+    return h + '</ul><p class="amr-stats-age">' + esc(t('ageNote')) + '</p>';
+  }
+  function egyptHtml(regions) {
+    var cairo = 0;
+    for (var i = 0; i < regions.length; i++) if (regions[i][0] === 'Africa/Cairo') cairo = regions[i][1];
+    if (!cairo) return '';
+    return '<h4>' + esc(t('egyptRegions')) + '</h4><ul class="amr-stats-bars"><li><span class="amr-stats-bar-lbl">' + esc(t('cairoLabel')) + '</span><span class="amr-stats-bar-track"><span class="amr-stats-bar-fill" style="width:100%"></span></span><b>' + cairo + '</b></li></ul><p class="amr-stats-note">' + esc(t('egyptNote')) + '</p>';
+  }
+  function perAppHtml(store) {
+    var h = '<ul class="amr-stats-bars">';
+    for (var i = 0; i < APP_IDS.length; i++) {
+      var a = store.apps && store.apps[APP_IDS[i]];
+      h += '<li><span class="amr-stats-bar-lbl">' + esc(APP_NAMES[APP_IDS[i]] || APP_IDS[i]) + '</span><b>' + (a ? (a.total || 0) : 0) + ' ' + esc(t('visits')) + '</b></li>';
+    }
+    return h + '</ul>';
+  }
+  function cloudRegionsObj(obj) {
+    var out = [];
+    try { for (var k in obj) out.push([k.replace(/_/g, '/'), obj[k]]); } catch (e) {}
+    out.sort(function (x, y) { return y[1] - x[1]; });
+    return out.slice(0, 5);
+  }
+  function renderInto(el) {
+    try {
+      if (!el) return;
+      var L = localStats();
+      var store = loadStore();
+      var mid = measurementId();
+      var c = cloudCache;
+      var total = (c && c.hasData) ? c.total : L.total;
+      var today = (c && c.hasData) ? c.today : L.today;
+      var unique = (c && c.hasData) ? c.today : '–';
+      var regions = (c && c.hasData && c.regions) ? cloudRegionsObj(c.regions) : L.regions.slice(0, 5);
+      var regionCount = (c && c.hasData && c.regions) ? Object.keys(c.regions).length : L.regions.length;
+      var src = (c && c.hasData) ? t('allDevices') : t('thisDevice');
+
+      var h = '<div class="amr-stats" dir="auto">';
+      h += '<h3 class="amr-stats-title">' + esc(t('statsTitle')) + '</h3>';
+      h += '<p class="amr-stats-daysline">' + esc(t('daysVisited')) + ': <b>' + L.days + '</b> · ' + esc(src) + '</p>';
+      h += '<div class="amr-stats-cards">';
+      h += statCard(t('totalVisits'), total, src);
+      h += statCard(t('todayVisits'), today, src);
+      h += statCard(t('uniqueVisitors'), unique, (c && c.hasData) ? '' : t('uniqueNeedCloud'));
+      h += statCard(t('regionsCount'), regionCount, '');
+      h += '</div>';
+      h += chartHtml(L);
+      h += '<h4>' + esc(t('region')) + '</h4>' + barRows(regions);
+      h += egyptHtml(regions);
+      h += '<h4>' + esc(APP_NAMES[APP_ID] || APP_ID) + ' — ' + esc(t('statsTitle')) + '</h4>' + perAppHtml(store);
+      h += ageHtml();
+      h += '<div class="amr-stats-cloud" data-amr-stats-cloud>';
+      if (!cloudReady) h += '<p class="amr-stats-note">' + esc(t('cloudUnavailable')) + '</p>';
+      else h += '<p class="amr-stats-note">' + esc(t('cloudNote')) + '</p>';
+      h += '<button type="button" class="amr-stats-refresh" data-amr-stats-refresh>' + esc(t('refresh')) + '</button></div>';
+      if (!mid) h += '<p class="amr-stats-note">' + esc(t('analyticsOff')) + '</p>';
+      h += '</div>';
+      el.innerHTML = h;
+      var btn = el.querySelector('[data-amr-stats-refresh]');
+      if (btn) btn.addEventListener('click', function () { try { cloudNow(); } catch (e) {} });
+    } catch (e) {}
+  }
+  function aggregateLocal() {
+    var store = loadStore();
+    var d = todayStr();
+    var tot = 0, tod = 0, daysSet = {}, regionsMap = {}, daysMap = {};
+    try {
+      for (var k in (store.apps || {})) {
+        var a = store.apps[k] || {};
+        tot += (a.total || 0);
+        tod += ((a.days && a.days[d]) || 0);
+        for (var dd in (a.days || {})) { daysSet[dd] = 1; daysMap[dd] = (daysMap[dd] || 0) + (a.days[dd] || 0); }
+        for (var z in (a.regions || {})) regionsMap[z] = (regionsMap[z] || 0) + (a.regions[z] || 0);
+      }
+    } catch (e) {}
+    var regions = [];
+    for (var r in regionsMap) regions.push([r, regionsMap[r]]);
+    regions.sort(function (x, y) { return y[1] - x[1]; });
+    return { total: tot, today: tod, days: Object.keys(daysSet).length, regions: regions, daysMap: daysMap, store: store };
+  }
+  function renderAggregate(el) {
+    try {
+      var A = aggregateLocal();
+      var mid = measurementId();
+      var h = '<div class="amr-stats" dir="auto"><h3 class="amr-stats-title">' + esc(t('statsTitle')) + '</h3>';
+      h += '<p class="amr-stats-daysline">' + esc(t('daysVisited')) + ': <b>' + A.days + '</b> · ' + esc(t('thisDevice')) + '</p>';
+      h += '<div class="amr-stats-cards">'
+        + statCard(t('totalVisits'), A.total, t('thisDevice'))
+        + statCard(t('todayVisits'), A.today, t('thisDevice'))
+        + statCard(t('uniqueVisitors'), '–', t('uniqueNeedCloud'))
+        + statCard(t('regionsCount'), A.regions.length, '')
+        + '</div>';
+      h += chartHtml(A);
+      h += '<h4>' + esc(t('region')) + '</h4>' + barRows(A.regions);
+      h += egyptHtml(A.regions);
+      h += '<h4>' + esc(t('statsTitle')) + '</h4>' + perAppHtml(A.store);
+      h += ageHtml();
+      h += '<div class="amr-stats-cloud" data-amr-stats-cloud><p class="amr-stats-note">' + esc(t('cloudUnavailable')) + '</p>'
+        + '<button type="button" class="amr-stats-refresh" data-amr-stats-refresh>' + esc(t('refresh')) + '</button></div>';
+      if (!mid) h += '<p class="amr-stats-note">' + esc(t('analyticsOff')) + '</p>';
+      h += '</div>';
+      el.innerHTML = h;
+      var btn = el.querySelector('[data-amr-stats-refresh]');
+      if (btn) btn.addEventListener('click', function () { try { cloudNow(); } catch (e) {} });
+    } catch (e) {}
+  }
+  function renderAll() {
+    try {
+      var els = document.querySelectorAll('[data-amr-stats]');
+      for (var i = 0; i < els.length; i++) renderInto(els[i]);
+      var aggs = document.querySelectorAll('[data-amr-stats-all]');
+      for (var j = 0; j < aggs.length; j++) renderAggregate(aggs[j]);
+    } catch (e) {}
+  }
+
+  /* Init: record the visit locally, render any stats containers, arm the
+     one-time first-interaction cloud trigger. No network here. */
+  try { recordLoad(); } catch (e) {}
+  try {
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', function () { try { renderAll(); } catch (e) {} });
+    } else { renderAll(); }
+  } catch (e) {}
+  try {
+    var armed = false;
+    var arm = function () {
+      if (armed) return; armed = true;
+      try { cloudNow(); } catch (e) {}
+    };
+    if (typeof window.addEventListener === 'function') {
+      window.addEventListener('pointerdown', arm, { once: true, passive: true });
+      window.addEventListener('keydown', arm, { once: true });
+      window.addEventListener('scroll', arm, { once: true, passive: true });
+    }
+    window.amrStatsCloudNow = function () { try { cloudNow(); } catch (e) {} };
+    window.amrStatsRender = function () { try { renderAll(); } catch (e) {} };
+    window.amrStatsAppId = APP_ID;
+  } catch (e) {}
+})();
 </script>
 </body>
 </html>
