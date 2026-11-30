@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>متجر تطبيقات عمرو مهدي — Amr Mahdey Apps</title>
+<script>try{var _sl=localStorage.getItem('amr-lang-v1')||'en';if(['ar','en','fr','it','es','de','tr'].indexOf(_sl)<0)_sl='en';document.documentElement.lang=_sl;document.documentElement.dir=_sl==='ar'?'rtl':'ltr';}catch(e){}</script>
+<title>Amr Mahdey Apps Store</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230A1B33'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23FFD666' font-family='sans-serif' font-weight='bold'%3E%D9%85%3C/text%3E%3C/svg%3E">
-<meta name="description" content="متجر تطبيقات عمرو مهدي: أدوات عملية مجانية للتجربة من المتصفح — شبكات، شؤون موظفين، بحث عن شغل، وبناء سيرة ذاتية. من غير حساب ومن غير تثبيت.">
+<meta name="description" content="Amr Mahdey's apps store: practical free tools to try from the browser — networking, HR &amp; personnel, job search, and CV building. No account, no installation.">
 <style>
 :root{
   --navy-950:#0A1B33; --navy-900:#10233F; --navy-800:#16365C; --brand:#1F4E8C; --brand-2:#2E6DB4;
@@ -96,22 +97,6 @@ ul{padding-inline-start:20px}
    a sticky xnav covers the site's own sticky header (and its theme button) on scroll. */
 .amui-xnav{position:static !important}
 
-.amui-xnav{background:linear-gradient(135deg,var(--navy-900,#10233F),var(--navy-950,#0A1B33));color:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid rgba(255,214,102,.35)}
-.amui-xnav-row{display:flex;align-items:center;gap:2px;max-width:1080px;margin:0 auto;padding:6px 12px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
-.amui-xnav-row::-webkit-scrollbar{display:none}
-.amui-xnav-brand{font-weight:800;font-size:.95rem;color:#fff;text-decoration:none;padding:6px 10px;flex:none}
-.amui-xnav-brand span{color:var(--gold,#FFD666)}
-.amui-xnav-row a.amui-xlink{color:var(--gold,#FFD666);text-decoration:none;padding:6px 9px;border-radius:8px;font-size:.88rem;flex:none}
-.amui-xnav-row a.amui-xlink:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
-.amui-xnav-row a.amui-xlink[aria-current="page"]{background:rgba(255,214,102,.18);color:#fff;font-weight:700}
-.amui-xnav-sep{color:rgba(255,255,255,.35);flex:none;padding:0 2px}
-.amui-xfoot{background:linear-gradient(135deg,var(--navy-900,#10233F),var(--navy-950,#0A1B33));color:#CFE0F2;margin-top:32px}
-.amui-xfoot-inner{max-width:1080px;margin:0 auto;padding:20px 16px 24px;display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between}
-.amui-xfoot-links{display:flex;flex-wrap:wrap;gap:6px 16px}
-.amui-xfoot a{color:var(--gold,#FFD666);text-decoration:none;font-size:.92rem}
-.amui-xfoot a:hover{color:#fff;text-decoration:underline}
-.amui-xfoot-credit{font-size:.9rem;color:#CFE0F2}
-.amui-xfoot-credit b{color:#fff}
 
 /* AMUI:START — Amr Mahdey UI shared snippet v1 (extracted 2026-11-30)
    Source: ~/workspace/apps/template/amr-mahdey-ui.css v7.0 (round 31 / publish 19).
@@ -239,107 +224,118 @@ html[data-theme="dark"] .amr-stats-age{color:var(--gold-text,#FFD666)}
 .amr-stats-bar-fill{display:block;height:100%;background:linear-gradient(90deg,var(--brand,#1F4E8C),var(--gold-500,#E9B949))}
 .amr-stats-daysline{font-size:.92rem;color:var(--muted,#5B6B7C);margin:0 0 10px}
 .amr-stats-sub{font-size:.82rem;color:var(--muted,#5B6B7C);font-weight:400}
+
+/* LANG-MENU v1: 7-language dropdown (portal pattern, round 22). */
+.lang-wrap{position:relative;flex:none}
+#langBtn::after{content:"▾";font-size:11px;line-height:1}
+.lang-menu{position:absolute;top:calc(100% + 6px);inset-inline-end:0;min-width:190px;max-width:calc(100vw - 24px);background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:10px;box-shadow:0 8px 24px rgba(10,27,51,.18);padding:6px;z-index:50}
+.lang-menu [role="menuitemradio"]{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:44px;padding:0 12px;background:none;border:0;border-radius:8px;font-size:14px;font-weight:600;color:var(--ink);cursor:pointer;text-align:start;font-family:inherit}
+.lang-menu [role="menuitemradio"]:hover,.lang-menu [role="menuitemradio"]:focus-visible{background:var(--surface-2)}
+.lang-menu [role="menuitemradio"] .lang-check{visibility:hidden;color:var(--brand);font-weight:800}
+.lang-menu [role="menuitemradio"].on .lang-check{visibility:visible}
+[dir="rtl"] .lang-menu [role="menuitemradio"]{text-align:start}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap topbar">
-    <a class="brand" href="#top">متجر تطبيقات <span>عمرو مهدي</span></a>
+    <a class="brand" href="#top" data-i18n="brandName">Amr Mahdey <span>Apps Store</span></a>
     <nav>
-      <a href="#apps">التطبيقات</a>
-      <a href="#how">كيف يعمل؟</a>
-      <a href="#soon">قريباً</a>
-      <a href="#links">روابط</a>
+      <a href="#apps" data-i18n="navApps">Apps</a>
+      <a href="#how" data-i18n="navHow">How it works</a>
+      <a href="#soon" data-i18n="navSoon">Coming soon</a>
+      <a href="#links" data-i18n="navLinks">Links</a>
     </nav>
-    <button class="btn" id="themeBtn" type="button">🌙 ليلي</button>
+    <button class="btn" id="themeBtn" type="button">🌙 Dark mode</button>
+    <div class="lang-wrap"><button class="btn" id="langBtn" type="button" aria-label="Language" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu">🌐 <span id="langLabel">English</span></button><div id="langMenu" class="lang-menu" role="menu" aria-label="Language" hidden><button type="button" role="menuitemradio" aria-checked="false" data-lang="ar">العربية<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="en">English<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="fr">Français<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="it">Italiano<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="es">Español<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="de">Deutsch<span class="lang-check" aria-hidden="true">✓</span></button><button type="button" role="menuitemradio" aria-checked="false" data-lang="tr">Türkçe<span class="lang-check" aria-hidden="true">✓</span></button></div></div>
   </div>
 </header>
-<nav class="amui-xnav" aria-label="مواقع عمرو مهدي">
+<nav class="amui-xnav" id="xnavBar" aria-label="Amr Mahdey's sites">
   <div class="amui-xnav-row">
-    <a class="amui-xnav-brand" href="https://amrmahdey3-dotcom.github.io/apps/">عمرو مهدي <span>• تطبيقات</span></a>
+    <a class="amui-xnav-brand" href="https://amrmahdey3-dotcom.github.io/apps/" data-i18n="xnavBrand">Amr Mahdey <span>• Apps</span></a>
     <span class="amui-xnav-sep" aria-hidden="true">|</span>
-    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/ccna-learn/">تعلم CCNA</a>
-    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/cv-builder-site/">باني السيرة الذاتية</a>
-    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/job-search/">البحث عن شغل</a>
-    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/hr-personnel/">شؤون الموظفين</a>
-    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/free-tools/">أدوات مجانية</a>
-    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/personal-portfolio/">الملف الشخصي</a>
-    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/apps-store/" aria-current="page">متجر التطبيقات</a>
-    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/English-Learn/">تعلم الإنجليزية</a>
+    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/ccna-learn/" data-i18n="xnavCCNA">Learn CCNA</a>
+    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/cv-builder-site/" data-i18n="xnavCV">CV Builder</a>
+    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/job-search/" data-i18n="xnavJobs">Job Search</a>
+    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/hr-personnel/" data-i18n="xnavHR">HR &amp; Personnel</a>
+    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/free-tools/" data-i18n="xnavFree">Free Tools</a>
+    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/personal-portfolio/" data-i18n="xnavPortfolio">Portfolio</a>
+    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/apps-store/" aria-current="page" data-i18n="xnavStore">Apps Store</a>
+    <a class="amui-xlink" href="https://amrmahdey3-dotcom.github.io/English-Learn/" data-i18n="xnavEnglish">Learn English</a>
   </div>
 </nav>
 
 <main id="top">
 <section class="hero">
   <div class="wrap">
-    <h1>متجر تطبيقات <span>عمرو مهدي</span></h1>
-    <p>أدوات عملية بنيت من خبرة شغل حقيقية: شبكات، شؤون موظفين، بحث عن شغل، وبناء سيرة ذاتية. جرّبها كلها مجاناً من المتصفح — من غير حساب، ومن غير تثبيت، وتشتغل أوفلاين.</p>
+    <h1 data-i18n="heroTitle">Amr Mahdey <span>Apps Store</span></h1>
+    <p data-i18n="heroLead">Practical tools built from real work experience: networking, HR &amp; personnel, job search, and CV building. Try them all free from your browser — no account, no installation, and they work offline.</p>
     <div class="cta">
-      <a class="btn gold" href="#apps">تصفّح التطبيقات ←</a>
-      <a class="btn" href="https://amrmahdey3-dotcom.github.io/apps/" style="color:#fff;background:transparent;border-color:#fff">البوابة الرئيسية</a>
+      <a class="btn gold" href="#apps" data-i18n="heroBrowse">Browse the apps →</a>
+      <a class="btn" href="https://amrmahdey3-dotcom.github.io/apps/" style="color:#fff;background:transparent;border-color:#fff" data-i18n="heroPortal">Main portal</a>
     </div>
     <div class="stats">
-      <div class="stat"><b>12</b><span>منتجاً جاهزاً للتجربة: 4 تطبيقات + 8 مواقع</span></div>
-      <div class="stat"><b>0</b><span>حساب مطلوب — افتح وجرّب على طول</span></div>
-      <div class="stat"><b>100%</b><span>تعمل من المتصفح على الموبايل والكمبيوتر</span></div>
-      <div class="stat"><b>8</b><span>مواقع مستقلة منشورة — كلها حية الآن</span></div>
+      <div class="stat"><b>12</b><span data-i18n="stat1">products ready to try: 4 apps + 8 sites</span></div>
+      <div class="stat"><b>0</b><span data-i18n="stat2">account needed — open and try right away</span></div>
+      <div class="stat"><b>100%</b><span data-i18n="stat3">work from the browser on mobile and computer</span></div>
+      <div class="stat"><b>8</b><span data-i18n="stat4">standalone sites published — all live now</span></div>
     </div>
   </div>
 </section>
 
 <section id="apps">
   <div class="wrap">
-    <h2>📱 التطبيقات والمواقع</h2>
-    <p class="lead">اختار التصنيف، أو تصفّح الكل. كل منتج يفتح من المتصفح مباشرة — من غير حساب ولا تثبيت.</p>
-    <div class="filters" role="group" aria-label="تصفية المنتجات حسب التصنيف">
-      <button class="filter-btn active" type="button" data-filter="all">الكل</button>
-      <button class="filter-btn" type="button" data-filter="network">شبكات</button>
-      <button class="filter-btn" type="button" data-filter="hr">HR</button>
-      <button class="filter-btn" type="button" data-filter="jobs">شغل</button>
-      <button class="filter-btn" type="button" data-filter="cv">سيرة ذاتية</button>
-      <button class="filter-btn" type="button" data-filter="learn">تعلّم</button>
-      <button class="filter-btn" type="button" data-filter="tools">أدوات ومواقع</button>
+    <h2 data-i18n="appsTitle">📱 Apps and sites</h2>
+    <p class="lead" data-i18n="appsLead">Pick a category, or browse everything. Every product opens straight from the browser — no account, no installation.</p>
+    <div class="filters" id="filtersGroup" role="group" aria-label="Filter products by category">
+      <button class="filter-btn active" type="button" data-filter="all" data-i18n="filterAll">All</button>
+      <button class="filter-btn" type="button" data-filter="network" data-i18n="filterNetwork">Networking</button>
+      <button class="filter-btn" type="button" data-filter="hr" data-i18n="filterHR">HR</button>
+      <button class="filter-btn" type="button" data-filter="jobs" data-i18n="filterJobs">Jobs</button>
+      <button class="filter-btn" type="button" data-filter="cv" data-i18n="filterCV">CV</button>
+      <button class="filter-btn" type="button" data-filter="learn" data-i18n="filterLearn">Learn</button>
+      <button class="filter-btn" type="button" data-filter="tools" data-i18n="filterTools">Tools &amp; sites</button>
     </div>
-    <p class="empty" id="emptyMsg">لا توجد منتجات في هذا التصنيف حالياً.</p>
+    <p class="empty" id="emptyMsg">No products in this category yet.</p>
     <div class="grid cols-2" id="appGrid">
-      <!-- البطاقات تُبنى من data/catalogue-v1.json عند التحميل (انظر السكربت بالأسفل). -->
+      <!-- Cards are built from data/catalogue-v1.json on load (see the script below). -->
     </div>
   </div>
 </section>
 
 <section id="how">
   <div class="wrap">
-    <h2>⚙️ كيف يعمل؟</h2>
-    <p class="lead">من غير تعقيد: افتح الرابط، وابدأ على طول. لا تنتظر تحميل متجر ولا إنشاء حساب.</p>
+    <h2 data-i18n="howTitle">⚙️ How does it work?</h2>
+    <p class="lead" data-i18n="howLead">No complications: open the link and start right away. No waiting for a store download, no account to create.</p>
     <div class="grid cols-2">
-      <div class="card step"><div class="num">1</div><h3>افتح من المتصفح</h3><p>كل التطبيقات صفحات ويب — افتح رابط النسخة التجريبية من الموبايل أو الكمبيوتر، وستعمل مباشرة.</p></div>
-      <div class="card step"><div class="num">2</div><h3>من غير تثبيت</h3><p>لا حاجة لتحميل أي شيء. وإن انقطع الإنترنت بعد أول تحميل، تبقى التطبيقات شغالة أوفلاين.</p></div>
-      <div class="card step"><div class="num">3</div><h3>من غير حساب</h3><p>لا تسجيل ولا كلمة مرور. افتح وجرّب فوراً — وبياناتك تخصّك وحدك.</p></div>
-      <div class="card step"><div class="num">4</div><h3>بياناتك على جهازك</h3><p>البيانات التي تدخلها تُحفظ في متصفحك فقط (localStorage) — لا تُرسل لأي سيرفر، وتبقى معك على جهازك.</p></div>
+      <div class="card step"><div class="num">1</div><h3 data-i18n="step1Title">Open from the browser</h3><p data-i18n="step1Body">All the apps are web pages — open the demo link from your phone or computer and it works right away.</p></div>
+      <div class="card step"><div class="num">2</div><h3 data-i18n="step2Title">No installation</h3><p data-i18n="step2Body">Nothing to download. And if the internet drops after the first load, the apps keep working offline.</p></div>
+      <div class="card step"><div class="num">3</div><h3 data-i18n="step3Title">No account</h3><p data-i18n="step3Body">No sign-up, no password. Open and try right away — and your data is yours alone.</p></div>
+      <div class="card step"><div class="num">4</div><h3 data-i18n="step4Title">Your data stays on your device</h3><p data-i18n="step4Body">Anything you enter is saved in your browser only (localStorage) — it is never sent to any server, and it stays with you on your device.</p></div>
     </div>
-    <div class="note">💡 كل التطبيقات مستضافة مجاناً على GitHub Pages. تطبيق أندرويد قيد التحضير — وحتى ذلك الحين، كل شيء يعمل بالكامل من المتصفح.</div>
+    <div class="note" data-i18n="howNote">💡 All apps are hosted free on GitHub Pages. An Android app is coming soon — until then, everything works fully from the browser.</div>
   </div>
 </section>
 
 <section id="soon">
   <div class="wrap">
-    <h2>🚀 قريباً</h2>
-    <p class="lead">مشروعان تحت التطوير الآن — تابع هذه الصفحة لتعرف الجديد أول بأول. لا روابط لهما بعد — أي رابط يظهر لاحقاً سيكون هنا أولاً.</p>
+    <h2 data-i18n="soonTitle">🚀 Coming soon</h2>
+    <p class="lead" data-i18n="soonLead">Two projects in development right now — follow this page to hear what is new first. No links for them yet — any link that appears later will be here first.</p>
     <div class="grid cols-2">
-      <div class="card soon"><span class="tag">قيد التخطيط</span><h3>محرك التقديم التلقائي — <span>Auto-Apply Engine</span></h3><p>نظام عمرو الخاص للتقديم على الوظائف: يبحث ويتتبع ويجهّز المسودات بنفسه — التقديم التلقائي فقط حيث يُسمح به، والردود بموافقته. ما زال في مرحلة التخطيط، وسيظهر أولاً داخل Job Hunt Hub.</p></div>
-      <div class="card soon"><span class="tag">قيد التحضير</span><h3>قناة يوتيوب «شبكات مع عمرو»</h3><p>شرح الشبكات وCCNA بالعربي — فيديو 8–10 دقائق كل أسبوع. أول فيديو: «إيه هو الـ Subnetting؟ شرح من الصفر» — قريباً. لا يوجد رابط للقناة بعد.</p></div>
+      <div class="card soon"><span class="tag" data-i18n="soonTagPlan">In planning</span><h3 data-i18n="soonAutoTitle"><span>Auto-Apply Engine</span> — automatic job-application engine</h3><p data-i18n="soonAutoBody">Amr's own system for applying to jobs: it searches, tracks and prepares drafts by itself — automatic applying only where allowed, and replies only with his approval. Still in the planning stage, and it will appear first inside Job Hunt Hub.</p></div>
+      <div class="card soon"><span class="tag" data-i18n="soonTagPrep">Coming soon</span><h3 data-i18n="soonYtTitle">YouTube channel "شبكات مع عمرو" (Networks with Amr)</h3><p data-i18n="soonYtBody">Networking and CCNA explained in Arabic — one 8–10 minute video every week. First video: "إيه هو الـ Subnetting؟ شرح من الصفر" (What is Subnetting? Explained from scratch) — coming soon. No channel link yet.</p></div>
     </div>
   </div>
 </section>
 
 <section id="links">
   <div class="wrap">
-    <h2>🔗 روابط</h2>
+    <h2 data-i18n="linksTitle">🔗 Links</h2>
     <div class="grid cols-3">
-      <div class="card"><h3>البوابة الرئيسية</h3><p>كل التطبيقات في مكان واحد.</p><p><a href="https://amrmahdey3-dotcom.github.io/apps/">افتح البوابة ←</a></p></div>
-      <div class="card"><h3>GitHub</h3><p>مشاريع عمرو مهدي والمصادر المفتوحة.</p><p><a href="https://github.com/amrmahdey3-dotcom">github.com/amrmahdey3-dotcom ←</a></p></div>
-      <div class="card"><h3>LinkedIn</h3><p>الملف المهني لعمرو مهدي.</p><p><a href="https://www.linkedin.com/in/amr-osama-mahdey-029868418">LinkedIn ←</a></p></div>
-      <div class="card"><h3>كل المواقع المستقلة</h3><p>روابط المواقع الثمانية في مكان واحد.</p><p><a href="https://amrmahdey3-dotcom.github.io/ccna-learn/">تعلّم CCNA ←</a> · <a href="https://amrmahdey3-dotcom.github.io/cv-builder-site/">باني السيرة الذاتية ←</a> · <a href="https://amrmahdey3-dotcom.github.io/job-search/">البحث عن شغل ←</a> · <a href="https://amrmahdey3-dotcom.github.io/hr-personnel/">شؤون الموظفين ←</a> · <a href="https://amrmahdey3-dotcom.github.io/free-tools/">الأدوات المجانية ←</a> · <a href="https://amrmahdey3-dotcom.github.io/English-Learn/">تعلّم الإنجليزية ←</a> · <a href="https://amrmahdey3-dotcom.github.io/personal-portfolio/">الملف الشخصي ←</a> · <a href="https://amrmahdey3-dotcom.github.io/apps-store/">متجر التطبيقات ←</a></p></div>
+      <div class="card"><h3 data-i18n="linksPortalTitle">Main portal</h3><p data-i18n="linksPortalBody">All the apps in one place.</p><p><a href="https://amrmahdey3-dotcom.github.io/apps/" data-i18n="linksPortalLink">Open the portal →</a></p></div>
+      <div class="card"><h3 data-i18n="linksGithubTitle">GitHub</h3><p data-i18n="linksGithubBody">Amr Mahdey's projects and open source.</p><p><a href="https://github.com/amrmahdey3-dotcom" data-i18n="linksGithubLink">github.com/amrmahdey3-dotcom →</a></p></div>
+      <div class="card"><h3 data-i18n="linksLinkedTitle">LinkedIn</h3><p data-i18n="linksLinkedBody">Amr Mahdey's professional profile.</p><p><a href="https://www.linkedin.com/in/amr-osama-mahdey-029868418" data-i18n="linksLinkedLink">LinkedIn →</a></p></div>
+      <div class="card"><h3 data-i18n="linksAllTitle">All standalone sites</h3><p data-i18n="linksAllBody">Links to all eight sites in one place.</p><p><a href="https://amrmahdey3-dotcom.github.io/ccna-learn/" data-i18n="linksAllCCNA">CCNA Learn →</a> · <a href="https://amrmahdey3-dotcom.github.io/cv-builder-site/" data-i18n="linksAllCV">CV Builder →</a> · <a href="https://amrmahdey3-dotcom.github.io/job-search/" data-i18n="linksAllJobs">Job Search →</a> · <a href="https://amrmahdey3-dotcom.github.io/hr-personnel/" data-i18n="linksAllHR">HR &amp; Personnel →</a> · <a href="https://amrmahdey3-dotcom.github.io/free-tools/" data-i18n="linksAllFree">Free Tools →</a> · <a href="https://amrmahdey3-dotcom.github.io/English-Learn/" data-i18n="linksAllEnglish">Learn English →</a> · <a href="https://amrmahdey3-dotcom.github.io/personal-portfolio/" data-i18n="linksAllPortfolio">Portfolio →</a> · <a href="https://amrmahdey3-dotcom.github.io/apps-store/" data-i18n="linksAllStore">Apps Store →</a></p></div>
     </div>
   </div>
 </section>
@@ -347,7 +343,7 @@ html[data-theme="dark"] .amr-stats-age{color:var(--gold-text,#FFD666)}
 
 
 <!-- Statistics (Amr Stats — anonymous visit counter). -->
-<section class="amr-stats-section" aria-label="الإحصائيات">
+<section class="amr-stats-section" id="statsSection" aria-label="Statistics">
   <div class="wrap">
     <div data-amr-stats-all></div>
   </div>
@@ -356,15 +352,15 @@ html[data-theme="dark"] .amr-stats-age{color:var(--gold-text,#FFD666)}
 <footer class="amui-xfoot">
   <div class="amui-xfoot-inner">
     <div class="amui-xfoot-links">
-      <a href="https://amrmahdey3-dotcom.github.io/apps/">بوابة التطبيقات</a>
-      <a href="https://amrmahdey3-dotcom.github.io/ccna-learn/">تعلم CCNA</a>
-      <a href="https://amrmahdey3-dotcom.github.io/cv-builder-site/">باني السيرة الذاتية</a>
-      <a href="https://amrmahdey3-dotcom.github.io/job-search/">البحث عن شغل</a>
-      <a href="https://amrmahdey3-dotcom.github.io/hr-personnel/">شؤون الموظفين</a>
-      <a href="https://amrmahdey3-dotcom.github.io/free-tools/">أدوات مجانية</a>
-      <a href="https://amrmahdey3-dotcom.github.io/personal-portfolio/">الملف الشخصي</a>
-      <a href="https://amrmahdey3-dotcom.github.io/apps-store/">متجر التطبيقات</a>
-      <a href="https://amrmahdey3-dotcom.github.io/English-Learn/">تعلم الإنجليزية</a>
+      <a href="https://amrmahdey3-dotcom.github.io/apps/" data-i18n="footPortal">Apps portal</a>
+      <a href="https://amrmahdey3-dotcom.github.io/ccna-learn/" data-i18n="xnavCCNA">Learn CCNA</a>
+      <a href="https://amrmahdey3-dotcom.github.io/cv-builder-site/" data-i18n="xnavCV">CV Builder</a>
+      <a href="https://amrmahdey3-dotcom.github.io/job-search/" data-i18n="xnavJobs">Job Search</a>
+      <a href="https://amrmahdey3-dotcom.github.io/hr-personnel/" data-i18n="xnavHR">HR &amp; Personnel</a>
+      <a href="https://amrmahdey3-dotcom.github.io/free-tools/" data-i18n="xnavFree">Free Tools</a>
+      <a href="https://amrmahdey3-dotcom.github.io/personal-portfolio/" data-i18n="xnavPortfolio">Portfolio</a>
+      <a href="https://amrmahdey3-dotcom.github.io/apps-store/" data-i18n="xnavStore">Apps Store</a>
+      <a href="https://amrmahdey3-dotcom.github.io/English-Learn/" data-i18n="xnavEnglish">Learn English</a>
       <a href="https://www.linkedin.com/in/amr-osama-mahdey-029868418">LinkedIn</a>
       <a href="https://github.com/amrmahdey3-dotcom">GitHub</a>
     </div>
@@ -373,12 +369,100 @@ html[data-theme="dark"] .amr-stats-age{color:var(--gold-text,#FFD666)}
 </footer>
 
 <script>
+/* ---------- i18n: English default, 7-language menu (portal pattern) ----------
+   Mirrors ~/workspace/apps/index.html (round 22 lang menu + DICT/t()/applyLang):
+   shared localStorage key "amr-lang-v1", default "en"; dir="rtl" only for ar.
+   UI chrome is translated in all 7 languages; long-form bodies are EN + AR
+   complete and fall back to English for fr/it/es/de/tr (t() EN fallback). */
+var LANGS=["ar","en","fr","it","es","de","tr"];
+var LANG_NAMES={ar:"العربية",en:"English",fr:"Français",it:"Italiano",es:"Español",de:"Deutsch",tr:"Türkçe"};
+var DICT={"en": {"pageTitle": "Amr Mahdey Apps Store", "metaDesc": "Amr Mahdey's apps store: practical free tools to try from the browser — networking, HR & personnel, job search, and CV building. No account, no installation.", "brandName": "Amr Mahdey <span>Apps Store</span>", "navApps": "Apps", "navHow": "How it works", "navSoon": "Coming soon", "navLinks": "Links", "themeToDark": "Dark mode", "themeToLight": "Light mode", "xnavLabel": "Amr Mahdey's sites", "xnavBrand": "Amr Mahdey <span>• Apps</span>", "xnavCCNA": "Learn CCNA", "xnavCV": "CV Builder", "xnavJobs": "Job Search", "xnavHR": "HR & Personnel", "xnavFree": "Free Tools", "xnavPortfolio": "Portfolio", "xnavStore": "Apps Store", "xnavEnglish": "Learn English", "footPortal": "Apps portal", "heroTitle": "Amr Mahdey <span>Apps Store</span>", "heroLead": "Practical tools built from real work experience: networking, HR & personnel, job search, and CV building. Try them all free from your browser — no account, no installation, and they work offline.", "heroBrowse": "Browse the apps →", "heroPortal": "Main portal", "stat1": "products ready to try: 4 apps + 8 sites", "stat2": "account needed — open and try right away", "stat3": "work from the browser on mobile and computer", "stat4": "standalone sites published — all live now", "appsTitle": "📱 Apps and sites", "appsLead": "Pick a category, or browse everything. Every product opens straight from the browser — no account, no installation.", "filtersLabel": "Filter products by category", "filterAll": "All", "filterNetwork": "Networking", "filterHR": "HR", "filterJobs": "Jobs", "filterCV": "CV", "filterLearn": "Learn", "filterTools": "Tools & sites", "emptyMsg": "No products in this category yet.", "catalogueError": "Could not load the catalogue — reload the page.", "howTitle": "⚙️ How does it work?", "howLead": "No complications: open the link and start right away. No waiting for a store download, no account to create.", "step1Title": "Open from the browser", "step1Body": "All the apps are web pages — open the demo link from your phone or computer and it works right away.", "step2Title": "No installation", "step2Body": "Nothing to download. And if the internet drops after the first load, the apps keep working offline.", "step3Title": "No account", "step3Body": "No sign-up, no password. Open and try right away — and your data is yours alone.", "step4Title": "Your data stays on your device", "step4Body": "Anything you enter is saved in your browser only (localStorage) — it is never sent to any server, and it stays with you on your device.", "howNote": "💡 All apps are hosted free on GitHub Pages. An Android app is coming soon — until then, everything works fully from the browser.", "soonTitle": "🚀 Coming soon", "soonLead": "Two projects in development right now — follow this page to hear what is new first. No links for them yet — any link that appears later will be here first.", "soonTagPlan": "In planning", "soonAutoTitle": "<span>Auto-Apply Engine</span> — automatic job-application engine", "soonAutoBody": "Amr's own system for applying to jobs: it searches, tracks and prepares drafts by itself — automatic applying only where allowed, and replies only with his approval. Still in the planning stage, and it will appear first inside Job Hunt Hub.", "soonTagPrep": "Coming soon", "soonYtTitle": "YouTube channel \"شبكات مع عمرو\" (Networks with Amr)", "soonYtBody": "Networking and CCNA explained in Arabic — one 8–10 minute video every week. First video: \"إيه هو الـ Subnetting؟ شرح من الصفر\" (What is Subnetting? Explained from scratch) — coming soon. No channel link yet.", "linksTitle": "🔗 Links", "linksPortalTitle": "Main portal", "linksPortalBody": "All the apps in one place.", "linksPortalLink": "Open the portal →", "linksGithubTitle": "GitHub", "linksGithubBody": "Amr Mahdey's projects and open source.", "linksGithubLink": "github.com/amrmahdey3-dotcom →", "linksLinkedTitle": "LinkedIn", "linksLinkedBody": "Amr Mahdey's professional profile.", "linksLinkedLink": "LinkedIn →", "linksAllTitle": "All standalone sites", "linksAllBody": "Links to all eight sites in one place.", "linksAllCCNA": "CCNA Learn →", "linksAllCV": "CV Builder →", "linksAllJobs": "Job Search →", "linksAllHR": "HR & Personnel →", "linksAllFree": "Free Tools →", "linksAllEnglish": "Learn English →", "linksAllPortfolio": "Portfolio →", "linksAllStore": "Apps Store →", "tagNetwork": "Networking", "tagHR": "HR", "tagJobs": "Jobs", "tagCV": "CV", "tagLearn": "Learn", "tagTools": "Tools & sites", "statsTitle": "Statistics", "standaloneSite": "Standalone site →"}, "ar": {"pageTitle": "متجر تطبيقات عمرو مهدي", "metaDesc": "متجر تطبيقات عمرو مهدي: أدوات عملية مجانية للتجربة من المتصفح — شبكات، شؤون موظفين، بحث عن شغل، وبناء سيرة ذاتية. من غير حساب ومن غير تثبيت.", "brandName": "متجر تطبيقات <span>عمرو مهدي</span>", "navApps": "التطبيقات", "navHow": "كيف يعمل؟", "navSoon": "قريباً", "navLinks": "روابط", "themeToDark": "ليلي", "themeToLight": "نهاري", "xnavLabel": "مواقع عمرو مهدي", "xnavBrand": "عمرو مهدي <span>• تطبيقات</span>", "xnavCCNA": "تعلم CCNA", "xnavCV": "باني السيرة الذاتية", "xnavJobs": "البحث عن شغل", "xnavHR": "شؤون الموظفين", "xnavFree": "أدوات مجانية", "xnavPortfolio": "الملف الشخصي", "xnavStore": "متجر التطبيقات", "xnavEnglish": "تعلم الإنجليزية", "footPortal": "بوابة التطبيقات", "heroTitle": "متجر تطبيقات <span>عمرو مهدي</span>", "heroLead": "أدوات عملية بنيت من خبرة شغل حقيقية: شبكات، شؤون موظفين، بحث عن شغل، وبناء سيرة ذاتية. جرّبها كلها مجاناً من المتصفح — من غير حساب، ومن غير تثبيت، وتشتغل أوفلاين.", "heroBrowse": "تصفّح التطبيقات ←", "heroPortal": "البوابة الرئيسية", "stat1": "منتجاً جاهزاً للتجربة: 4 تطبيقات + 8 مواقع", "stat2": "حساب مطلوب — افتح وجرّب على طول", "stat3": "تعمل من المتصفح على الموبايل والكمبيوتر", "stat4": "مواقع مستقلة منشورة — كلها حية الآن", "appsTitle": "📱 التطبيقات والمواقع", "appsLead": "اختار التصنيف، أو تصفّح الكل. كل منتج يفتح من المتصفح مباشرة — من غير حساب ولا تثبيت.", "filtersLabel": "تصفية المنتجات حسب التصنيف", "filterAll": "الكل", "filterNetwork": "شبكات", "filterHR": "HR", "filterJobs": "شغل", "filterCV": "سيرة ذاتية", "filterLearn": "تعلّم", "filterTools": "أدوات ومواقع", "emptyMsg": "لا توجد منتجات في هذا التصنيف حالياً.", "catalogueError": "تعذّر تحميل الكتالوج — أعد تحميل الصفحة.", "howTitle": "⚙️ كيف يعمل؟", "howLead": "من غير تعقيد: افتح الرابط، وابدأ على طول. لا تنتظر تحميل متجر ولا إنشاء حساب.", "step1Title": "افتح من المتصفح", "step1Body": "كل التطبيقات صفحات ويب — افتح رابط النسخة التجريبية من الموبايل أو الكمبيوتر، وستعمل مباشرة.", "step2Title": "من غير تثبيت", "step2Body": "لا حاجة لتحميل أي شيء. وإن انقطع الإنترنت بعد أول تحميل، تبقى التطبيقات شغالة أوفلاين.", "step3Title": "من غير حساب", "step3Body": "لا تسجيل ولا كلمة مرور. افتح وجرّب فوراً — وبياناتك تخصّك وحدك.", "step4Title": "بياناتك على جهازك", "step4Body": "البيانات التي تدخلها تُحفظ في متصفحك فقط (localStorage) — لا تُرسل لأي سيرفر، وتبقى معك على جهازك.", "howNote": "💡 كل التطبيقات مستضافة مجاناً على GitHub Pages. تطبيق أندرويد قيد التحضير — وحتى ذلك الحين، كل شيء يعمل بالكامل من المتصفح.", "soonTitle": "🚀 قريباً", "soonLead": "مشروعان تحت التطوير الآن — تابع هذه الصفحة لتعرف الجديد أول بأول. لا روابط لهما بعد — أي رابط يظهر لاحقاً سيكون هنا أولاً.", "soonTagPlan": "قيد التخطيط", "soonAutoTitle": "محرك التقديم التلقائي — <span>Auto-Apply Engine</span>", "soonAutoBody": "نظام عمرو الخاص للتقديم على الوظائف: يبحث ويتتبع ويجهّز المسودات بنفسه — التقديم التلقائي فقط حيث يُسمح به، والردود بموافقته. ما زال في مرحلة التخطيط، وسيظهر أولاً داخل Job Hunt Hub.", "soonTagPrep": "قيد التحضير", "soonYtTitle": "قناة يوتيوب «شبكات مع عمرو»", "soonYtBody": "شرح الشبكات وCCNA بالعربي — فيديو 8–10 دقائق كل أسبوع. أول فيديو: «إيه هو الـ Subnetting؟ شرح من الصفر» — قريباً. لا يوجد رابط للقناة بعد.", "linksTitle": "🔗 روابط", "linksPortalTitle": "البوابة الرئيسية", "linksPortalBody": "كل التطبيقات في مكان واحد.", "linksPortalLink": "افتح البوابة ←", "linksGithubTitle": "GitHub", "linksGithubBody": "مشاريع عمرو مهدي والمصادر المفتوحة.", "linksGithubLink": "github.com/amrmahdey3-dotcom ←", "linksLinkedTitle": "LinkedIn", "linksLinkedBody": "الملف المهني لعمرو مهدي.", "linksLinkedLink": "LinkedIn ←", "linksAllTitle": "كل المواقع المستقلة", "linksAllBody": "روابط المواقع الثمانية في مكان واحد.", "linksAllCCNA": "تعلّم CCNA ←", "linksAllCV": "باني السيرة الذاتية ←", "linksAllJobs": "البحث عن شغل ←", "linksAllHR": "شؤون الموظفين ←", "linksAllFree": "الأدوات المجانية ←", "linksAllEnglish": "تعلّم الإنجليزية ←", "linksAllPortfolio": "الملف الشخصي ←", "linksAllStore": "متجر التطبيقات ←", "tagNetwork": "شبكات", "tagHR": "HR", "tagJobs": "شغل", "tagCV": "سيرة ذاتية", "tagLearn": "تعلّم", "tagTools": "أدوات ومواقع", "statsTitle": "الإحصائيات", "standaloneSite": "الموقع المستقل ←"}, "fr": {"pageTitle": "Boutique d'applications d'Amr Mahdey", "brandName": "Boutique d'applis <span>Amr Mahdey</span>", "navApps": "Applis", "navHow": "Comment ça marche ?", "navSoon": "Bientôt", "navLinks": "Liens", "themeToDark": "Mode sombre", "themeToLight": "Mode clair", "xnavLabel": "Sites d'Amr Mahdey", "xnavBrand": "Amr Mahdey <span>• Applis</span>", "xnavCCNA": "Apprendre CCNA", "xnavCV": "Créateur de CV", "xnavJobs": "Recherche d'emploi", "xnavHR": "RH et personnel", "xnavFree": "Outils gratuits", "xnavPortfolio": "Portfolio", "xnavStore": "Boutique d'applis", "xnavEnglish": "Apprendre l'anglais", "footPortal": "Portail des applis", "heroTitle": "Boutique d'applications <span>Amr Mahdey</span>", "heroBrowse": "Parcourir les applis →", "heroPortal": "Portail principal", "stat1": "produits prêts à essayer : 4 applis + 8 sites", "stat2": "compte requis — ouvrez et essayez tout de suite", "stat3": "fonctionnent dans le navigateur, sur mobile et ordinateur", "stat4": "sites autonomes publiés — tous en ligne", "appsTitle": "📱 Applis et sites", "filtersLabel": "Filtrer les produits par catégorie", "filterAll": "Tout", "filterNetwork": "Réseaux", "filterHR": "RH", "filterJobs": "Emploi", "filterCV": "CV", "filterLearn": "Apprendre", "filterTools": "Outils et sites", "emptyMsg": "Aucun produit dans cette catégorie pour le moment.", "catalogueError": "Impossible de charger le catalogue — rechargez la page.", "howTitle": "⚙️ Comment ça marche ?", "step1Title": "Ouvrir dans le navigateur", "step2Title": "Aucune installation", "step3Title": "Aucun compte", "step4Title": "Vos données restent sur votre appareil", "soonTitle": "🚀 Bientôt", "soonTagPlan": "En planification", "soonTagPrep": "Bientôt disponible", "linksTitle": "🔗 Liens", "linksPortalTitle": "Portail principal", "linksPortalLink": "Ouvrir le portail →", "linksGithubTitle": "GitHub", "linksGithubLink": "github.com/amrmahdey3-dotcom →", "linksLinkedTitle": "LinkedIn", "linksLinkedLink": "LinkedIn →", "linksAllTitle": "Tous les sites autonomes", "linksAllCCNA": "Apprendre CCNA →", "linksAllCV": "Créateur de CV →", "linksAllJobs": "Recherche d'emploi →", "linksAllHR": "RH et personnel →", "linksAllFree": "Outils gratuits →", "linksAllEnglish": "Apprendre l'anglais →", "linksAllPortfolio": "Portfolio →", "linksAllStore": "Boutique d'applis →", "tagNetwork": "Réseaux", "tagHR": "RH", "tagJobs": "Emploi", "tagCV": "CV", "tagLearn": "Apprendre", "tagTools": "Outils et sites", "statsTitle": "Statistiques", "standaloneSite": "Site autonome →"}, "it": {"pageTitle": "Negozio di app di Amr Mahdey", "brandName": "Negozio di app <span>Amr Mahdey</span>", "navApps": "App", "navHow": "Come funziona?", "navSoon": "Prossimamente", "navLinks": "Link", "themeToDark": "Modalità scura", "themeToLight": "Modalità chiara", "xnavLabel": "Siti di Amr Mahdey", "xnavBrand": "Amr Mahdey <span>• App</span>", "xnavCCNA": "Impara CCNA", "xnavCV": "Creatore di CV", "xnavJobs": "Ricerca di lavoro", "xnavHR": "HR e personale", "xnavFree": "Strumenti gratuiti", "xnavPortfolio": "Portfolio", "xnavStore": "Negozio di app", "xnavEnglish": "Impara l'inglese", "footPortal": "Portale delle app", "heroTitle": "Negozio di app <span>Amr Mahdey</span>", "heroBrowse": "Sfoglia le app →", "heroPortal": "Portale principale", "stat1": "prodotti pronti da provare: 4 app + 8 siti", "stat2": "account richiesto — apri e prova subito", "stat3": "funzionano dal browser su cellulare e computer", "stat4": "siti autonomi pubblicati — tutti online ora", "appsTitle": "📱 App e siti", "filtersLabel": "Filtra i prodotti per categoria", "filterAll": "Tutti", "filterNetwork": "Reti", "filterHR": "HR", "filterJobs": "Lavoro", "filterCV": "CV", "filterLearn": "Impara", "filterTools": "Strumenti e siti", "emptyMsg": "Nessun prodotto in questa categoria per ora.", "catalogueError": "Impossibile caricare il catalogo — ricarica la pagina.", "howTitle": "⚙️ Come funziona?", "step1Title": "Apri dal browser", "step2Title": "Nessuna installazione", "step3Title": "Nessun account", "step4Title": "I tuoi dati restano sul tuo dispositivo", "soonTitle": "🚀 Prossimamente", "soonTagPlan": "In pianificazione", "soonTagPrep": "In arrivo", "linksTitle": "🔗 Link", "linksPortalTitle": "Portale principale", "linksPortalLink": "Apri il portale →", "linksGithubTitle": "GitHub", "linksGithubLink": "github.com/amrmahdey3-dotcom →", "linksLinkedTitle": "LinkedIn", "linksLinkedLink": "LinkedIn →", "linksAllTitle": "Tutti i siti autonomi", "linksAllCCNA": "Impara CCNA →", "linksAllCV": "Creatore di CV →", "linksAllJobs": "Ricerca di lavoro →", "linksAllHR": "HR e personale →", "linksAllFree": "Strumenti gratuiti →", "linksAllEnglish": "Impara l'inglese →", "linksAllPortfolio": "Portfolio →", "linksAllStore": "Negozio di app →", "tagNetwork": "Reti", "tagHR": "HR", "tagJobs": "Lavoro", "tagCV": "CV", "tagLearn": "Impara", "tagTools": "Strumenti e siti", "statsTitle": "Statistiche", "standaloneSite": "Sito autonomo →"}, "es": {"pageTitle": "Tienda de aplicaciones de Amr Mahdey", "brandName": "Tienda de apps <span>Amr Mahdey</span>", "navApps": "Aplicaciones", "navHow": "¿Cómo funciona?", "navSoon": "Próximamente", "navLinks": "Enlaces", "themeToDark": "Modo oscuro", "themeToLight": "Modo claro", "xnavLabel": "Sitios de Amr Mahdey", "xnavBrand": "Amr Mahdey <span>• Aplicaciones</span>", "xnavCCNA": "Aprender CCNA", "xnavCV": "Creador de CV", "xnavJobs": "Búsqueda de empleo", "xnavHR": "RR. HH. y personal", "xnavFree": "Herramientas gratis", "xnavPortfolio": "Portafolio", "xnavStore": "Tienda de apps", "xnavEnglish": "Aprender inglés", "footPortal": "Portal de aplicaciones", "heroTitle": "Tienda de aplicaciones <span>Amr Mahdey</span>", "heroBrowse": "Explorar las aplicaciones →", "heroPortal": "Portal principal", "stat1": "productos listos para probar: 4 aplicaciones + 8 sitios", "stat2": "cuenta necesaria — abre y prueba ahora mismo", "stat3": "funcionan desde el navegador en el móvil y el ordenador", "stat4": "sitios independientes publicados — todos en vivo ahora", "appsTitle": "📱 Aplicaciones y sitios", "filtersLabel": "Filtrar productos por categoría", "filterAll": "Todos", "filterNetwork": "Redes", "filterHR": "RR. HH.", "filterJobs": "Empleo", "filterCV": "CV", "filterLearn": "Aprender", "filterTools": "Herramientas y sitios", "emptyMsg": "No hay productos en esta categoría por ahora.", "catalogueError": "No se pudo cargar el catálogo — recarga la página.", "howTitle": "⚙️ ¿Cómo funciona?", "step1Title": "Abrir desde el navegador", "step2Title": "Sin instalación", "step3Title": "Sin cuenta", "step4Title": "Tus datos quedan en tu dispositivo", "soonTitle": "🚀 Próximamente", "soonTagPlan": "En planificación", "soonTagPrep": "Próximamente", "linksTitle": "🔗 Enlaces", "linksPortalTitle": "Portal principal", "linksPortalLink": "Abrir el portal →", "linksGithubTitle": "GitHub", "linksGithubLink": "github.com/amrmahdey3-dotcom →", "linksLinkedTitle": "LinkedIn", "linksLinkedLink": "LinkedIn →", "linksAllTitle": "Todos los sitios independientes", "linksAllCCNA": "Aprender CCNA →", "linksAllCV": "Creador de CV →", "linksAllJobs": "Búsqueda de empleo →", "linksAllHR": "RR. HH. y personal →", "linksAllFree": "Herramientas gratis →", "linksAllEnglish": "Aprender inglés →", "linksAllPortfolio": "Portafolio →", "linksAllStore": "Tienda de apps →", "tagNetwork": "Redes", "tagHR": "RR. HH.", "tagJobs": "Empleo", "tagCV": "CV", "tagLearn": "Aprender", "tagTools": "Herramientas y sitios", "statsTitle": "Estadísticas", "standaloneSite": "Sitio independiente →"}, "de": {"pageTitle": "App-Store von Amr Mahdey", "brandName": "<span>Amr Mahdey</span> App-Store", "navApps": "Apps", "navHow": "Wie funktioniert es?", "navSoon": "Demnächst", "navLinks": "Links", "themeToDark": "Dunkelmodus", "themeToLight": "Hellmodus", "xnavLabel": "Websites von Amr Mahdey", "xnavBrand": "Amr Mahdey <span>• Apps</span>", "xnavCCNA": "CCNA lernen", "xnavCV": "Lebenslauf-Ersteller", "xnavJobs": "Jobsuche", "xnavHR": "HR & Personal", "xnavFree": "Kostenlose Tools", "xnavPortfolio": "Portfolio", "xnavStore": "App-Store", "xnavEnglish": "Englisch lernen", "footPortal": "App-Portal", "heroTitle": "<span>Amr Mahdey</span> App-Store", "heroBrowse": "Apps durchsuchen →", "heroPortal": "Hauptportal", "stat1": "Produkte zum Ausprobieren: 4 Apps + 8 Websites", "stat2": "Konto nötig — öffnen und sofort ausprobieren", "stat3": "laufen im Browser auf Handy und Computer", "stat4": "eigenständige Websites veröffentlicht — alle jetzt live", "appsTitle": "📱 Apps und Websites", "filtersLabel": "Produkte nach Kategorie filtern", "filterAll": "Alle", "filterNetwork": "Netzwerke", "filterHR": "HR", "filterJobs": "Jobs", "filterCV": "Lebenslauf", "filterLearn": "Lernen", "filterTools": "Tools & Websites", "emptyMsg": "Keine Produkte in dieser Kategorie.", "catalogueError": "Katalog konnte nicht geladen werden — Seite neu laden.", "howTitle": "⚙️ Wie funktioniert es?", "step1Title": "Im Browser öffnen", "step2Title": "Keine Installation", "step3Title": "Kein Konto", "step4Title": "Deine Daten bleiben auf deinem Gerät", "soonTitle": "🚀 Demnächst", "soonTagPlan": "In Planung", "soonTagPrep": "In Vorbereitung", "linksTitle": "🔗 Links", "linksPortalTitle": "Hauptportal", "linksPortalLink": "Portal öffnen →", "linksGithubTitle": "GitHub", "linksGithubLink": "github.com/amrmahdey3-dotcom →", "linksLinkedTitle": "LinkedIn", "linksLinkedLink": "LinkedIn →", "linksAllTitle": "Alle eigenständigen Websites", "linksAllCCNA": "CCNA lernen →", "linksAllCV": "Lebenslauf-Ersteller →", "linksAllJobs": "Jobsuche →", "linksAllHR": "HR & Personal →", "linksAllFree": "Kostenlose Tools →", "linksAllEnglish": "Englisch lernen →", "linksAllPortfolio": "Portfolio →", "linksAllStore": "App-Store →", "tagNetwork": "Netzwerke", "tagHR": "HR", "tagJobs": "Jobs", "tagCV": "Lebenslauf", "tagLearn": "Lernen", "tagTools": "Tools & Websites", "statsTitle": "Statistiken", "standaloneSite": "Eigenständige Website →"}, "tr": {"pageTitle": "Amr Mahdey Uygulama Mağazası", "brandName": "<span>Amr Mahdey</span> Uygulama Mağazası", "navApps": "Uygulamalar", "navHow": "Nasıl çalışır?", "navSoon": "Yakında", "navLinks": "Bağlantılar", "themeToDark": "Koyu mod", "themeToLight": "Açık mod", "xnavLabel": "Amr Mahdey'nin siteleri", "xnavBrand": "Amr Mahdey <span>• Uygulamalar</span>", "xnavCCNA": "CCNA öğren", "xnavCV": "CV Oluşturucu", "xnavJobs": "İş arama", "xnavHR": "İK ve personel", "xnavFree": "Ücretsiz araçlar", "xnavPortfolio": "Portföy", "xnavStore": "Uygulama Mağazası", "xnavEnglish": "İngilizce öğren", "footPortal": "Uygulama portalı", "heroTitle": "<span>Amr Mahdey</span> Uygulama Mağazası", "heroBrowse": "Uygulamalara göz at →", "heroPortal": "Ana portal", "stat1": "denemeye hazır ürün: 4 uygulama + 8 site", "stat2": "hesap gerekli — açın ve hemen deneyin", "stat3": "mobilde ve bilgisayarda tarayıcıdan çalışır", "stat4": "bağımsız siteler yayında — hepsi şu an canlı", "appsTitle": "📱 Uygulamalar ve siteler", "filtersLabel": "Ürünleri kategoriye göre filtrele", "filterAll": "Tümü", "filterNetwork": "Ağlar", "filterHR": "İK", "filterJobs": "İş", "filterCV": "CV", "filterLearn": "Öğren", "filterTools": "Araçlar ve siteler", "emptyMsg": "Bu kategoride henüz ürün yok.", "catalogueError": "Katalog yüklenemedi — sayfayı yenileyin.", "howTitle": "⚙️ Nasıl çalışır?", "step1Title": "Tarayıcıdan aç", "step2Title": "Kurulum yok", "step3Title": "Hesap yok", "step4Title": "Verileriniz cihazınızda kalır", "soonTitle": "🚀 Yakında", "soonTagPlan": "Planlama aşamasında", "soonTagPrep": "Hazırlanıyor", "linksTitle": "🔗 Bağlantılar", "linksPortalTitle": "Ana portal", "linksPortalLink": "Portalı aç →", "linksGithubTitle": "GitHub", "linksGithubLink": "github.com/amrmahdey3-dotcom →", "linksLinkedTitle": "LinkedIn", "linksLinkedLink": "LinkedIn →", "linksAllTitle": "Tüm bağımsız siteler", "linksAllCCNA": "CCNA öğren →", "linksAllCV": "CV Oluşturucu →", "linksAllJobs": "İş arama →", "linksAllHR": "İK ve personel →", "linksAllFree": "Ücretsiz araçlar →", "linksAllEnglish": "İngilizce öğren →", "linksAllPortfolio": "Portföy →", "linksAllStore": "Uygulama Mağazası →", "tagNetwork": "Ağlar", "tagHR": "İK", "tagJobs": "İş", "tagCV": "CV", "tagLearn": "Öğren", "tagTools": "Araçlar ve siteler", "statsTitle": "İstatistikler", "standaloneSite": "Bağımsız site →"}};
+var CARD_META_EN={"nettools": {"tagKey": "tagNetwork", "cats": ["network"], "title": "<span>NetTools</span>", "desc": "Networking tools and CCNA exam preparation — everything you need to practise in one place.", "bullets": ["Subnetting calculator and network splitting", "A CCNA question bank with explanations", "A full exam simulator with timer and score", "Hands-on labs: VLAN, Routing and more"], "btn": "Try the demo →"}, "hr-app": {"tagKey": "tagHR", "cats": ["hr"], "title": "<span>HR App</span> — HR & Personnel App", "desc": "HR & personnel management for factories and companies — from attendance to end of service.", "bullets": ["Attendance, leave and holidays", "Salaries and end-of-service benefits", "Ramadan meals and their daily lists", "HR follow-up and social insurance"], "btn": "Try the demo →"}, "job-hunt-hub": {"tagKey": "tagJobs", "cats": ["jobs"], "title": "<span>Job Hunt Hub</span>", "desc": "The job-search centre — organise your applications and interviews and keep your search in one place.", "bullets": ["Track job applications and their status", "Interview preparation and questions", "CV tools inside the hub", "A verified salary guide and career ladder"], "btn": "Try the demo →"}, "cv-builder": {"tagKey": "tagCV", "cats": ["cv"], "title": "<span>CV Builder</span> — CV Builder", "desc": "Build an ATS-ready CV in Arabic and English — in minutes.", "bullets": ["A guided 5-step builder with live preview", "Single-column templates that are safe for ATS", "A keyword checker against the job ad", "Export to Word, PDF and plain text"], "btn": "Try the demo →", "extra": [{"url": "https://amrmahdey3-dotcom.github.io/cv-builder-site/", "labelKey": "standaloneSite"}]}, "ccna-learn": {"tagKey": "tagNetwork", "cats": ["network", "learn"], "title": "<span>CCNA Learn</span> — CCNA learning site", "desc": "A free site to learn CCNA 200-301 in Arabic — from zero to the exam.", "bullets": ["A structured learning path in 6 stages", "An interactive Subnetting calculator for practice", "Quick practice questions with explanations", "An 8-week study plan and salary guide"], "btn": "Open the site →"}, "job-search": {"tagKey": "tagJobs", "cats": ["jobs"], "title": "Job Search site", "desc": "A standalone site for job searching — application and interview tools in one place.", "bullets": ["An application tracker with status counters", "Salary tables for Egypt and the Gulf", "Interview questions with answers", "A guide to job-search platforms"], "btn": "Open the site →"}, "hr-personnel": {"tagKey": "tagHR", "cats": ["hr"], "title": "HR & Personnel site", "desc": "A standalone site for the HR app — attendance, salaries, leave and labour law.", "bullets": ["Labour Law 14 of 2025 basics", "An interactive leave guide", "End-of-service benefit calculator", "A daily Ramadan meals counter", "Employee file checklist"], "btn": "Open the site →"}, "free-tools": {"tagKey": "tagTools", "cats": ["tools"], "title": "Free Tools site", "desc": "A set of free everyday tools that work from the browser — for work, study and daily life.", "bullets": ["Subnetting calculator", "Salary ladder", "End-of-service calculator", "Unit converters", "Password generator", "CIDR table"], "btn": "Open the site →"}, "personal-portfolio": {"tagKey": "tagTools", "cats": ["tools"], "title": "Personal site — <span>Portfolio</span>", "desc": "Amr Mahdey's full personal profile — experience, projects and CV.", "bullets": ["Experience timeline from 2017 to today", "Skills, stated with full honesty", "All projects in one place", "YouTube channel \"شبكات مع عمرو\" (Networks with Amr)"], "btn": "Open the site →"}, "english-learn": {"tagKey": "tagLearn", "cats": ["learn"], "title": "<span>English Learn</span> — English learning site", "desc": "A standalone site to learn English — all in English, with an \"عربي\" button that flips the whole page to Arabic, for all levels: beginner, intermediate and advanced.", "bullets": ["302 words and 210 sentences, including 100 work and IT sentences", "8 grammar rules", "Daily training and 2 tests"], "btn": "Open the site →"}, "cv-builder-site": {"tagKey": "tagCV", "cats": ["cv"], "title": "CV Builder — the standalone site", "desc": "Build an ATS-ready CV in 5 steps, in Arabic, for free — the standalone-site version of the app.", "bullets": null, "btn": "Open the site →"}, "apps-store": {"tagKey": "tagTools", "cats": ["tools"], "title": "Apps Store — this store", "desc": "You are here now — this store: all the apps and sites in one place, try them all free from the browser.", "bullets": null, "btn": "Open the store →"}};
+var CARD_META_AR={"nettools": {"tagKey": "tagNetwork", "cats": ["network"], "title": "<span>NetTools</span>", "desc": "أدوات الشبكات والاستعداد لشهادة CCNA — كل ما تحتاجه للتدريب في مكان واحد.", "bullets": ["حاسبة Subnetting وتقسيم الشبكات", "بنك أسئلة CCNA موثّق بالشرح", "محاكي امتحان كامل بمؤقت ونتيجة", "معامل عملية: VLAN و Routing وغيرها"], "btn": "جرّب النسخة التجريبية ←"}, "hr-app": {"tagKey": "tagHR", "cats": ["hr"], "title": "<span>HR App</span> — تطبيق شؤون الموظفين", "desc": "إدارة شؤون الموظفين للمصانع والشركات — من الحضور لحد نهاية الخدمة.", "bullets": ["الحضور والانصراف والإجازات", "المرتبات ونهاية الخدمة", "وجبات رمضان وكشوفاتها اليومية", "متابعة شؤون الموظفين والتأمينات"], "btn": "جرّب النسخة التجريبية ←"}, "job-hunt-hub": {"tagKey": "tagJobs", "cats": ["jobs"], "title": "<span>Job Hunt Hub</span>", "desc": "مركز البحث عن شغل — نظّم تقديماتك ومقابلاتك وخلّي بحثك في مكان واحد.", "bullets": ["تتبّع التقديمات على الوظائف وحالتها", "التحضير للمقابلات وأسئلتها", "أدوات السيرة الذاتية داخل المركز", "دليل مرتبات وسلّم وظيفي موثّق"], "btn": "جرّب النسخة التجريبية ←"}, "cv-builder": {"tagKey": "tagCV", "cats": ["cv"], "title": "<span>CV Builder</span> — باني السيرة الذاتية", "desc": "ابنِ سيرة ذاتية جاهزة لأنظمة التتبع (ATS) بالعربي والإنجليزي — في دقائق.", "bullets": ["باني موجّه في 5 خطوات بمعاينة حية", "قوالب عمود واحد آمنة على ATS", "فاحص كلمات مقابل إعلان الوظيفة", "تصدير Word و PDF ونص عادي"], "btn": "جرّب النسخة التجريبية ←", "extra": [{"url": "https://amrmahdey3-dotcom.github.io/cv-builder-site/", "labelKey": "standaloneSite"}]}, "ccna-learn": {"tagKey": "tagNetwork", "cats": ["network", "learn"], "title": "<span>CCNA Learn</span> — موقع تعلّم CCNA", "desc": "موقع مجاني لتعلّم CCNA 200-301 بالعربي — من الصفر لحد الامتحان.", "bullets": ["مسار تعلم مرتب في 6 مراحل", "حاسبة Subnetting تفاعلية للتدريب", "أسئلة تدريب سريعة مع الشرح", "خطة دراسة 8 أسابيع ودليل مرتبات"], "btn": "افتح الموقع ←"}, "job-search": {"tagKey": "tagJobs", "cats": ["jobs"], "title": "موقع البحث عن شغل", "desc": "موقع مستقل مخصص للبحث عن الوظائف — أدوات التقديم والمقابلات في مكان واحد.", "bullets": ["متتبع تقديمات بعدّادات الحالات", "جداول مرتبات مصر والخليج", "أسئلة مقابلات بإجاباتها", "دليل منصات البحث عن شغل"], "btn": "افتح الموقع ←"}, "hr-personnel": {"tagKey": "tagHR", "cats": ["hr"], "title": "موقع HR وشؤون الموظفين", "desc": "موقع مستقل لتطبيق شؤون الموظفين — الحضور والمرتبات والإجازات وقانون العمل.", "bullets": ["أساسيات قانون العمل 14 لسنة 2025", "دليل إجازات تفاعلي", "حاسبة مكافأة نهاية الخدمة", "أداة عدّ وجبات رمضان اليومية", "قائمة ملف الموظف"], "btn": "افتح الموقع ←"}, "free-tools": {"tagKey": "tagTools", "cats": ["tools"], "title": "موقع الأدوات المجانية", "desc": "مجموعة أدوات يومية مجانية تعمل من المتصفح — للشغل والدراسة والحياة اليومية.", "bullets": ["حاسبة Subnetting", "سلّم المرتبات", "حاسبة نهاية الخدمة", "محوّلات وحدات", "مولّد كلمات مرور", "جدول CIDR"], "btn": "افتح الموقع ←"}, "personal-portfolio": {"tagKey": "tagTools", "cats": ["tools"], "title": "الموقع الشخصي — <span>Portfolio</span>", "desc": "الملف الشخصي الكامل لعمرو مهدي — الخبرة والمشاريع والسيرة الذاتية.", "bullets": ["الخط الزمني للخبرة من 2017 حتى اليوم", "المهارات بصراحة كاملة", "كل المشاريع في مكان واحد", "قناة يوتيوب «شبكات مع عمرو»"], "btn": "افتح الموقع ←"}, "english-learn": {"tagKey": "tagLearn", "cats": ["learn"], "title": "موقع تعلّم الإنجليزية — <span>English Learn</span>", "desc": "موقع مستقل لتعلّم اللغة الإنجليزية — كله بالإنجليزية مع زر «عربي» يقلب الصفحة كلها للعربية، ولجميع المستويات: مبتدئ ومتوسط ومتقدم.", "bullets": ["302 كلمة و210 جمل، منها 100 جملة شغل وتقنية معلومات", "8 قواعد نحوية", "تدريب يومي واختباران"], "btn": "افتح الموقع ←"}, "cv-builder-site": {"tagKey": "tagCV", "cats": ["cv"], "title": "باني السيرة الذاتية — الموقع المستقل", "desc": "ابنِ سيرة ذاتية جاهزة لأنظمة التتبع (ATS) في 5 خطوات، بالعربي، ومجاناً — نسخة الموقع المستقل من التطبيق.", "bullets": null, "btn": "افتح الموقع ←"}, "apps-store": {"tagKey": "tagTools", "cats": ["tools"], "title": "متجر التطبيقات — هذا المتجر", "desc": "أنت هنا الآن — هذا المتجر: كل التطبيقات والمواقع في مكان واحد، جرّبها كلها مجاناً من المتصفح.", "bullets": null, "btn": "افتح المتجر ←"}};
+function t(lang,key){var d=DICT[lang]||{};if(d[key]!=null)return d[key];if(DICT.en[key]!=null)return DICT.en[key];return DICT.ar[key]||"";}
+var currentLang="en";
+function applyLang(lang){
+  if(LANGS.indexOf(lang)<0)lang="en";
+  currentLang=lang;
+  var root=document.documentElement;
+  root.lang=lang;
+  root.dir=(lang==="ar")?"rtl":"ltr";
+  var els=document.querySelectorAll("[data-i18n]");
+  for(var i=0;i<els.length;i++){var k=els[i].getAttribute("data-i18n");els[i].innerHTML=t(lang,k);}
+  var ll=document.getElementById("langLabel");if(ll)ll.textContent=LANG_NAMES[lang]||lang;
+  updateLangMenu();
+  try{localStorage.setItem("amr-lang-v1",lang);}catch(e){}
+  document.title=t(lang,"pageTitle");
+  var md=document.querySelector('meta[name="description"]');if(md)md.setAttribute("content",t(lang,"metaDesc"));
+  var xnav=document.getElementById("xnavBar");if(xnav)xnav.setAttribute("aria-label",t(lang,"xnavLabel"));
+  var fg=document.getElementById("filtersGroup");if(fg)fg.setAttribute("aria-label",t(lang,"filtersLabel"));
+  var ss=document.getElementById("statsSection");if(ss)ss.setAttribute("aria-label",t(lang,"statsTitle"));
+  try{if(typeof applyTheme==="function"){applyTheme(document.documentElement.getAttribute("data-theme")==="dark"?"dark":"light");}}catch(e){}
+  try{var em=document.getElementById("emptyMsg");if(em&&em.style.display==="block"){em.textContent=t(lang,(typeof catalogueFailed!=="undefined"&&catalogueFailed)?"catalogueError":"emptyMsg");}}catch(e){}
+  try{if(typeof renderCatalogue==="function"&&typeof catalogueCache!=="undefined"&&catalogueCache){renderCatalogue();}}catch(e){}
+  try{if(typeof window.amrStatsRender==="function")window.amrStatsRender();}catch(e){}
+}
+function langMenuItems(){return Array.prototype.slice.call(document.querySelectorAll('#langMenu [role="menuitemradio"]'));}
+function updateLangMenu(){
+  var m=document.getElementById("langMenu");if(!m)return;
+  var items=langMenuItems();
+  for(var i=0;i<items.length;i++){
+    var on=items[i].getAttribute("data-lang")===currentLang;
+    items[i].setAttribute("aria-checked",on?"true":"false");
+    if(on)items[i].classList.add("on");else items[i].classList.remove("on");
+  }
+}
+function openLangMenu(){
+  var m=document.getElementById("langMenu"),b=document.getElementById("langBtn");
+  if(!m||!b)return;
+  m.hidden=false;b.setAttribute("aria-expanded","true");updateLangMenu();
+  var r=m.getBoundingClientRect();
+  var vw=(window.visualViewport&&window.visualViewport.width)||window.innerWidth||document.documentElement.clientWidth;
+  var dx=0;
+  if(r.right>vw-8)dx=(vw-8)-r.right;
+  if(r.left+dx<8)dx=8-r.left;
+  m.style.transform=dx?("translateX("+dx+"px)"):"";
+  var cur=m.querySelector(".on")||langMenuItems()[0];
+  if(cur)cur.focus();
+}
+function closeLangMenu(refocus){
+  var m=document.getElementById("langMenu"),b=document.getElementById("langBtn");
+  if(!m||!b||m.hidden)return;
+  m.hidden=true;b.setAttribute("aria-expanded","false");m.style.transform="";
+  if(refocus)b.focus();
+}
+function toggleLangMenu(ev){if(ev)ev.stopPropagation();var m=document.getElementById("langMenu");if(!m)return;if(m.hidden)openLangMenu();else closeLangMenu(false);}
+function selectLangMenu(l){applyLang(l);closeLangMenu(false);}
+document.addEventListener("click",function(ev){var w=(ev.target&&ev.target.closest)?ev.target.closest(".lang-wrap"):null;if(!w)closeLangMenu(false);});
+document.addEventListener("keydown",function(ev){
+  var m=document.getElementById("langMenu");if(!m||m.hidden)return;
+  if(ev.key==="Escape"){ev.preventDefault();closeLangMenu(true);return;}
+  if(ev.key==="ArrowDown"||ev.key==="ArrowUp"){
+    ev.preventDefault();
+    var items=langMenuItems();if(!items.length)return;
+    var idx=items.indexOf(document.activeElement);
+    if(idx<0)idx=(ev.key==="ArrowDown")?-1:0;
+    var next=(ev.key==="ArrowDown")?(idx+1)%items.length:(idx-1+items.length)%items.length;
+    items[next].focus();
+  }
+});
+try{
+  var savedLang=null;try{savedLang=localStorage.getItem("amr-lang-v1");}catch(e){}
+  applyLang(savedLang||"en");
+}catch(e){try{applyLang("en");}catch(e2){}}
+try{
+  var lb=document.getElementById("langBtn");if(lb)lb.addEventListener("click",function(ev){toggleLangMenu(ev);});
+  var __mi=document.querySelectorAll("#langMenu [data-lang]");
+  for(var __q=0;__q<__mi.length;__q++){__mi[__q].addEventListener("click",function(){selectLangMenu(this.getAttribute("data-lang"));});}
+}catch(e){}
+</script>
+<script>
 /* ---------- theme ---------- */
 var root=document.documentElement;
 var themeBtn=document.getElementById('themeBtn');
 function applyTheme(mode){
   root.setAttribute('data-theme',mode);
-  themeBtn.textContent=mode==='dark'?'☀️ نهاري':'🌙 ليلي';
+  themeBtn.textContent=(mode==='dark'?'☀️ ':'🌙 ')+t(currentLang,mode==='dark'?'themeToLight':'themeToDark');
 }
 themeBtn.addEventListener('click',function(){
   var next=root.getAttribute('data-theme')==='dark'?'light':'dark';
@@ -400,84 +484,39 @@ try{if(localStorage.getItem('apps-store-theme')==='dark'){applyTheme('dark');}}c
    research file (§4) forbids writing on a card until the count is settled.
    No prices, no sale language, no purchase button anywhere. */
 var CATALOGUE_ORDER=['nettools','hr-app','job-hunt-hub','cv-builder','ccna-learn','job-search','hr-personnel','free-tools','personal-portfolio','english-learn','cv-builder-site','apps-store'];
-var CARD_META={
-  'nettools':{tag:'شبكات',cats:['network'],title:'<span>NetTools</span>',
-    desc:'أدوات الشبكات والاستعداد لشهادة CCNA — كل ما تحتاجه للتدريب في مكان واحد.',
-    bullets:['حاسبة Subnetting وتقسيم الشبكات','بنك أسئلة CCNA موثّق بالشرح','محاكي امتحان كامل بمؤقت ونتيجة','معامل عملية: VLAN و Routing وغيرها'],
-    btn:'جرّب النسخة التجريبية ←'},
-  'hr-app':{tag:'HR',cats:['hr'],title:'<span>HR App</span> — تطبيق شؤون الموظفين',
-    desc:'إدارة شؤون الموظفين للمصانع والشركات — من الحضور لحد نهاية الخدمة.',
-    bullets:['الحضور والانصراف والإجازات','المرتبات ونهاية الخدمة','وجبات رمضان وكشوفاتها اليومية','متابعة شؤون الموظفين والتأمينات'],
-    btn:'جرّب النسخة التجريبية ←'},
-  'job-hunt-hub':{tag:'شغل',cats:['jobs'],title:'<span>Job Hunt Hub</span>',
-    desc:'مركز البحث عن شغل — نظّم تقديماتك ومقابلاتك وخلّي بحثك في مكان واحد.',
-    bullets:['تتبّع التقديمات على الوظائف وحالتها','التحضير للمقابلات وأسئلتها','أدوات السيرة الذاتية داخل المركز','دليل مرتبات وسلّم وظيفي موثّق'],
-    btn:'جرّب النسخة التجريبية ←'},
-  'cv-builder':{tag:'سيرة ذاتية',cats:['cv'],title:'<span>CV Builder</span> — باني السيرة الذاتية',
-    desc:'ابنِ سيرة ذاتية جاهزة لأنظمة التتبع (ATS) بالعربي والإنجليزي — في دقائق.',
-    bullets:['باني موجّه في 5 خطوات بمعاينة حية','قوالب عمود واحد آمنة على ATS','فاحص كلمات مقابل إعلان الوظيفة','تصدير Word و PDF ونص عادي'],
-    btn:'جرّب النسخة التجريبية ←',
-    extra:[{label:'الموقع المستقل ←',url:'https://amrmahdey3-dotcom.github.io/cv-builder-site/'}]},
-  'ccna-learn':{tag:'شبكات',cats:['network','learn'],title:'<span>CCNA Learn</span> — موقع تعلّم CCNA',
-    desc:'موقع مجاني لتعلّم CCNA 200-301 بالعربي — من الصفر لحد الامتحان.',
-    bullets:['مسار تعلم مرتب في 6 مراحل','حاسبة Subnetting تفاعلية للتدريب','أسئلة تدريب سريعة مع الشرح','خطة دراسة 8 أسابيع ودليل مرتبات'],
-    btn:'افتح الموقع ←'},
-  'job-search':{tag:'شغل',cats:['jobs'],title:'موقع البحث عن شغل',
-    desc:'موقع مستقل مخصص للبحث عن الوظائف — أدوات التقديم والمقابلات في مكان واحد.',
-    bullets:['متتبع تقديمات بعدّادات الحالات','جداول مرتبات مصر والخليج','أسئلة مقابلات بإجاباتها','دليل منصات البحث عن شغل'],
-    btn:'افتح الموقع ←'},
-  'hr-personnel':{tag:'HR',cats:['hr'],title:'موقع HR وشؤون الموظفين',
-    desc:'موقع مستقل لتطبيق شؤون الموظفين — الحضور والمرتبات والإجازات وقانون العمل.',
-    bullets:['أساسيات قانون العمل 14 لسنة 2025','دليل إجازات تفاعلي','حاسبة مكافأة نهاية الخدمة','أداة عدّ وجبات رمضان اليومية','قائمة ملف الموظف'],
-    btn:'افتح الموقع ←'},
-  'free-tools':{tag:'أدوات ومواقع',cats:['tools'],title:'موقع الأدوات المجانية',
-    desc:'مجموعة أدوات يومية مجانية تعمل من المتصفح — للشغل والدراسة والحياة اليومية.',
-    bullets:['حاسبة Subnetting','سلّم المرتبات','حاسبة نهاية الخدمة','محوّلات وحدات','مولّد كلمات مرور','جدول CIDR'],
-    btn:'افتح الموقع ←'},
-  'personal-portfolio':{tag:'أدوات ومواقع',cats:['tools'],title:'الموقع الشخصي — <span>Portfolio</span>',
-    desc:'الملف الشخصي الكامل لعمرو مهدي — الخبرة والمشاريع والسيرة الذاتية.',
-    bullets:['الخط الزمني للخبرة من 2017 حتى اليوم','المهارات بصراحة كاملة','كل المشاريع في مكان واحد','قناة يوتيوب «شبكات مع عمرو»'],
-    btn:'افتح الموقع ←'},
-  'english-learn':{tag:'تعلّم',cats:['learn'],title:'موقع تعلّم الإنجليزية — <span>English Learn</span>',
-    desc:'موقع مستقل لتعلّم اللغة الإنجليزية — كله بالإنجليزية مع زر «عربي» يقلب الصفحة كلها للعربية، ولجميع المستويات: مبتدئ ومتوسط ومتقدم.',
-    bullets:['302 كلمة و210 جمل، منها 100 جملة شغل وتقنية معلومات','8 قواعد نحوية','تدريب يومي واختباران'],
-    btn:'افتح الموقع ←'},
-  'cv-builder-site':{tag:'سيرة ذاتية',cats:['cv'],title:'باني السيرة الذاتية — الموقع المستقل',
-    desc:'ابنِ سيرة ذاتية جاهزة لأنظمة التتبع (ATS) في 5 خطوات، بالعربي، ومجاناً — نسخة الموقع المستقل من التطبيق.',
-    bullets:null,
-    btn:'افتح الموقع ←'},
-  'apps-store':{tag:'أدوات ومواقع',cats:['tools'],title:'متجر التطبيقات — هذا المتجر',
-    desc:'أنت هنا الآن — هذا المتجر: كل التطبيقات والمواقع في مكان واحد، جرّبها كلها مجاناً من المتصفح.',
-    bullets:null,
-    btn:'افتح المتجر ←'}
-};
+var catalogueCache=null;
+var catalogueFailed=false;
+function cardMeta(id){
+  if(currentLang==='ar'&&CARD_META_AR[id])return CARD_META_AR[id];
+  return CARD_META_EN[id];
+}
+function escHtml(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
 function buildCard(p){
-  var m=CARD_META[p.id];
+  var m=cardMeta(p.id);
   if(!m){return null;}
   var url=p.demoUrl||p.url;
   if(!url){return null;}
   var art=document.createElement('article');
   art.className='card app-card';
   art.setAttribute('data-category',m.cats.join(' '));
-  var html='<span class="tag">'+m.tag+'</span><h3>'+m.title+'</h3><p class="desc">'+m.desc+'</p>';
+  var html='<span class="tag">'+escHtml(t(currentLang,m.tagKey))+'</span><h3>'+m.title+'</h3><p class="desc">'+m.desc+'</p>';
   if(m.bullets&&m.bullets.length){
     html+='<ul>'+m.bullets.map(function(b){return '<li>'+b+'</li>';}).join('')+'</ul>';
   }
   html+='<div class="demo"><a class="btn primary" href="'+url+'">'+m.btn+'</a>';
   (m.extra||[]).forEach(function(l){
-    html+='<a class="btn" href="'+l.url+'">'+l.label+'</a>';
+    html+='<a class="btn" href="'+l.url+'">'+t(currentLang,l.labelKey)+'</a>';
   });
   html+='</div>';
   art.innerHTML=html;
   return art;
 }
-fetch('data/catalogue-v1.json').then(function(r){
-  if(!r.ok){throw new Error('catalogue HTTP '+r.status);}
-  return r.json();
-}).then(function(data){
+function renderCatalogue(){
+  if(!catalogueCache){return;}
   var items={};
-  (data.apps||[]).concat(data.sites||[]).forEach(function(p){items[p.id]=p;});
+  (catalogueCache.apps||[]).concat(catalogueCache.sites||[]).forEach(function(p){items[p.id]=p;});
   var grid=document.getElementById('appGrid');
+  grid.innerHTML='';
   var built=0;
   CATALOGUE_ORDER.forEach(function(id){
     var p=items[id];
@@ -485,17 +524,30 @@ fetch('data/catalogue-v1.json').then(function(r){
     var card=buildCard(p);
     if(card){grid.appendChild(card);built++;}
   });
-  if(built===0){
-    var msg=document.getElementById('emptyMsg');
-    msg.textContent='تعذّر تحميل الكتالوج — أعد تحميل الصفحة.';
-    msg.style.display='block';
-  }
-}).catch(function(){
   var msg=document.getElementById('emptyMsg');
-  msg.textContent='تعذّر تحميل الكتالوج — أعد تحميل الصفحة.';
+  if(built===0){
+    catalogueFailed=true;
+    msg.textContent=t(currentLang,'catalogueError');
+    msg.style.display='block';
+  }else{
+    catalogueFailed=false;
+    msg.style.display='none';
+    var active=document.querySelector('.filter-btn.active');
+    filterApps(active?active.getAttribute('data-filter'):'all');
+  }
+}
+fetch('data/catalogue-v1.json').then(function(r){
+  if(!r.ok){throw new Error('catalogue HTTP '+r.status);}
+  return r.json();
+}).then(function(data){
+  catalogueCache=data;
+  renderCatalogue();
+}).catch(function(){
+  catalogueFailed=true;
+  var msg=document.getElementById('emptyMsg');
+  msg.textContent=t(currentLang,'catalogueError');
   msg.style.display='block';
 });
-
 /* ---------- filter ---------- */
 function filterApps(category){
   var cards=document.querySelectorAll('#appGrid .app-card');
@@ -506,7 +558,9 @@ function filterApps(category){
     card.style.display=show?'':'none';
     if(show){visible++;}
   });
-  document.getElementById('emptyMsg').style.display=visible===0?'block':'none';
+  var em=document.getElementById('emptyMsg');
+  if(visible===0){em.textContent=t(currentLang,catalogueFailed?'catalogueError':'emptyMsg');em.style.display='block';}
+  else{em.style.display='none';}
   document.querySelectorAll('.filter-btn').forEach(function(btn){
     btn.classList.toggle('active',btn.getAttribute('data-filter')===category);
   });
@@ -518,7 +572,7 @@ document.querySelectorAll('.filter-btn').forEach(function(btn){
 </script>
 <script>
 /* Firebase config — Amr Mahdey Apps (stats only; loaded on demand by the Amr Stats snippet). */
-var FB_CONFIG = {apiKey: '<redacted>', authDomain: 'amr-mahdey-apps.firebaseapp.com', projectId: 'amr-mahdey-apps', storageBucket: 'amr-mahdey-apps.firebasestorage.app', messagingSenderId: '95599769424', appId: '1:95599769424:web:de0ec19dfe272e9e1bde55', measurementId: 'G-TYVZG08KG7'};
+var FB_CONFIG = {apiKey: 'AIzaSyBIukDVB57pQX7yxvyACfUlsNZ-09GvWjo', authDomain: 'amr-mahdey-apps.firebaseapp.com', projectId: 'amr-mahdey-apps', storageBucket: 'amr-mahdey-apps.firebasestorage.app', messagingSenderId: '95599769424', appId: '1:95599769424:web:de0ec19dfe272e9e1bde55', measurementId: 'G-TYVZG08KG7'};
 </script>
 <script>
 /* ============ Amr Mahdey Stats — anonymous visit counter + dashboard ============
@@ -571,7 +625,7 @@ var FB_CONFIG = {apiKey: '<redacted>', authDomain: 'amr-mahdey-apps.firebaseapp.
    ========================================================================== */
 (function () {
   var APP_ID = 'appsstore';
-  var DEFAULT_LANG = 'ar';
+  var DEFAULT_LANG = 'en';
   var LS_KEY = 'amr-stats-v1';
   var SDK = 'https://www.gstatic.com/firebasejs/10.12.2/';
   var cloudAttempted = false, cloudReady = false, analyticsDone = false;
@@ -665,7 +719,7 @@ var FB_CONFIG = {apiKey: '<redacted>', authDomain: 'amr-mahdey-apps.firebaseapp.
     try {
       if (typeof FB_CONFIG !== 'undefined' && FB_CONFIG && FB_CONFIG.projectId) return FB_CONFIG;
     } catch (e) {}
-    return { apiKey: '<redacted>', authDomain: 'amr-mahdey-apps.firebaseapp.com', projectId: 'amr-mahdey-apps', storageBucket: 'amr-mahdey-apps.firebasestorage.app', messagingSenderId: '95599769424', appId: '1:95599769424:web:de0ec19dfe272e9e1bde55', measurementId: 'G-TYVZG08KG7' };
+    return { apiKey: 'AIzaSyBIukDVB57pQX7yxvyACfUlsNZ-09GvWjo', authDomain: 'amr-mahdey-apps.firebaseapp.com', projectId: 'amr-mahdey-apps', storageBucket: 'amr-mahdey-apps.firebasestorage.app', messagingSenderId: '95599769424', appId: '1:95599769424:web:de0ec19dfe272e9e1bde55', measurementId: 'G-TYVZG08KG7' };
   }
   function measurementId() { try { var c = fbConfig(); return c.measurementId || ''; } catch (e) { return ''; } }
 
