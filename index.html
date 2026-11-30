@@ -67,12 +67,14 @@ h2{font-size:1.5rem;margin-bottom:6px}
 .step h3{margin-bottom:4px}
 .note{background:var(--gold-soft);border:1px solid var(--gold-500);border-radius:10px;padding:12px 14px;margin-top:14px;font-size:.95rem}
 .soon{opacity:.92}
-.soon .tag{background:var(--surface-2);color:var(--muted);border:1px dashed var(--line-strong)}
+.soon .tag{background:var(--surface-2);color:var(--ink);border:1px dashed var(--gold-500)}
+.published .demo{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+#soon .grid{grid-template-columns:repeat(2,1fr)}
 .empty{display:none;text-align:center;color:var(--muted);padding:24px 0}
 footer{background:var(--navy-950);color:#CFE0F2;padding:28px 0;text-align:center}
 footer a{color:var(--gold)}
 ul{padding-inline-start:20px}
-@media(max-width:560px){.hero{padding:32px 0 40px}nav{width:100%}}
+@media(max-width:560px){.hero{padding:32px 0 40px}nav{width:100%}#soon .grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -102,7 +104,7 @@ ul{padding-inline-start:20px}
       <div class="stat"><b>5</b><span>تطبيقات ومواقع جاهزة للتجربة</span></div>
       <div class="stat"><b>0</b><span>حساب مطلوب — افتح وجرّب على طول</span></div>
       <div class="stat"><b>100%</b><span>تعمل من المتصفح على الموبايل والكمبيوتر</span></div>
-      <div class="stat"><b>4</b><span>مشاريع جديدة قادمة قريباً</span></div>
+      <div class="stat"><b>4</b><span>مواقع جديدة منشورة الآن</span></div>
     </div>
   </div>
 </section>
@@ -209,13 +211,18 @@ ul{padding-inline-start:20px}
 
 <section id="soon">
   <div class="wrap">
-    <h2>🚀 قريباً</h2>
-    <p class="lead">مشاريع جديدة تحت التطوير — تابع هذه الصفحة لتعرف الجديد أول بأول.</p>
+    <h2>🆕 منشور الآن</h2>
+    <p class="lead">مواقع جديدة نُشرت مؤخراً — جرّبها مباشرة من المتصفح.</p>
     <div class="grid cols-2">
-      <div class="card soon"><span class="tag">قريباً</span><h3>موقع الأدوات المجانية</h3><p>مجموعة أدوات يومية مجانية تعمل من المتصفح — للشغل والدراسة والحياة اليومية.</p></div>
-      <div class="card soon"><span class="tag">قريباً</span><h3>موقع البحث عن شغل</h3><p>موقع مستقل مخصص للبحث عن الوظائف — أدوات التقديم والمقابلات في مكان واحد.</p></div>
-      <div class="card soon"><span class="tag">قريباً</span><h3>موقع HR وشؤون الموظفين</h3><p>موقع مستقل لتطبيق شؤون الموظفين — الحضور والمرتبات والإجازات وقانون العمل.</p></div>
-      <div class="card soon"><span class="tag">قريباً</span><h3>الموقع الشخصي — Portfolio</h3><p>الملف الشخصي الكامل لعمرو مهدي — الخبرة والمشاريع والسيرة الذاتية.</p></div>
+      <div class="card published"><span class="tag">منشور الآن</span><h3>موقع الأدوات المجانية</h3><p>مجموعة أدوات يومية مجانية تعمل من المتصفح — للشغل والدراسة والحياة اليومية.</p><div class="demo"><a class="btn primary" href="https://amrmahdey3-dotcom.github.io/free-tools/">افتح الموقع ←</a></div></div>
+      <div class="card published"><span class="tag">منشور الآن</span><h3>موقع البحث عن شغل</h3><p>موقع مستقل مخصص للبحث عن الوظائف — أدوات التقديم والمقابلات في مكان واحد.</p><div class="demo"><a class="btn primary" href="https://amrmahdey3-dotcom.github.io/job-search/">افتح الموقع ←</a></div></div>
+      <div class="card published"><span class="tag">منشور الآن</span><h3>موقع HR وشؤون الموظفين</h3><p>موقع مستقل لتطبيق شؤون الموظفين — الحضور والمرتبات والإجازات وقانون العمل.</p><div class="demo"><a class="btn primary" href="https://amrmahdey3-dotcom.github.io/hr-personnel/">افتح الموقع ←</a></div></div>
+      <div class="card published"><span class="tag">منشور الآن</span><h3>الموقع الشخصي — Portfolio</h3><p>الملف الشخصي الكامل لعمرو مهدي — الخبرة والمشاريع والسيرة الذاتية.</p><div class="demo"><a class="btn primary" href="https://amrmahdey3-dotcom.github.io/personal-portfolio/">افتح الموقع ←</a></div></div>
+    </div>
+    <h2 style="margin-top:28px">🚀 قريباً</h2>
+    <p class="lead">مشروع واحد تحت التطوير الآن — تابع هذه الصفحة لتعرف الجديد أول بأول.</p>
+    <div class="grid cols-2">
+      <div class="card soon"><span class="tag">قيد التطوير</span><h3>موقع تعلّم الإنجليزية</h3><p>موقع مستقل لتعلّم اللغة الإنجليزية — قيد التطوير الآن، وسيُنشر هنا فور جاهزيته.</p></div>
     </div>
   </div>
 </section>
