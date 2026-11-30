@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>متجر تطبيقات عمرو مهدي — Amr Mahdey Apps</title>
+<meta name="description" content="متجر تطبيقات عمرو مهدي: أدوات عملية مجانية للتجربة من المتصفح — شبكات، شؤون موظفين، بحث عن شغل، وبناء سيرة ذاتية. من غير حساب ومن غير تثبيت.">
+<style>
+:root{
+  --navy-950:#0A1B33; --navy-900:#10233F; --navy-800:#16365C; --brand:#1F4E8C; --brand-2:#2E6DB4;
+  --gold:#FFD666; --gold-500:#E9B949; --gold-text:#92600A; --gold-soft:#FEF3C7;
+  --bg:#EEF2F7; --surface:#FFFFFF; --surface-2:#F5F8FB; --ink:#17222E; --muted:#5B6B7C;
+  --line:#DBE2EA; --line-strong:#C3CEDB; --good:#067647; --good-bg:#DCFAE6;
+  --bad:#B42318; --bad-bg:#FEF3F2; --accent:#0EA5E9; --radius:14px;
+}
+html[data-theme="dark"]{
+  --bg:#0B1424; --surface:#152238; --surface-2:#1B2C47; --ink:#E6EDF5; --muted:#93A3B8;
+  --line:#27394F; --line-strong:#3A4F6A; --brand:#3B82F6; --brand-2:#60A5FA;
+  --gold-text:#FFD666; --gold-soft:#2A2410; --good-bg:#0E3B2C; --bad-bg:#3B1414;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+header{background:linear-gradient(135deg,var(--navy-900),var(--navy-950));color:#fff;position:sticky;top:0;z-index:10}
+.topbar{display:flex;align-items:center;gap:12px;padding:12px 0;flex-wrap:wrap}
+.brand{font-weight:800;font-size:1.25rem;color:#fff}
+.brand span{color:var(--gold)}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-inline-start:auto}
+nav a{color:#CFE0F2;padding:6px 10px;border-radius:8px;font-size:.95rem}
+nav a:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.btn{border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);border-radius:10px;padding:6px 12px;cursor:pointer;font-size:.9rem;font-family:inherit}
+.btn.primary{background:var(--gold-500);border-color:var(--gold-500);color:#1A1405;font-weight:700}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#1A1405;font-weight:700}
+.hero{background:linear-gradient(135deg,var(--navy-900),var(--navy-800));color:#fff;padding:48px 0 56px;text-align:center}
+.hero h1{font-size:clamp(1.6rem,5vw,2.6rem);line-height:1.4}
+.hero h1 span{color:var(--gold)}
+.hero p{color:#CFE0F2;max-width:720px;margin:14px auto 0}
+.hero .cta{margin-top:22px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:28px}
+.stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:14px}
+.stat b{display:block;font-size:1.5rem;color:var(--gold)}
+.stat span{font-size:.9rem;color:#CFE0F2}
+section{padding:36px 0}
+h2{font-size:1.5rem;margin-bottom:6px}
+.lead{color:var(--muted);margin-bottom:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.grid{display:grid;gap:14px}
+.grid.cols-2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.grid.cols-3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.app-card{display:flex;flex-direction:column}
+.app-card h3{font-size:1.25rem;margin-bottom:2px}
+.app-card h3 span{font-family:monospace;direction:ltr;unicode-bidi:plaintext}
+.app-card .desc{color:var(--muted);margin-bottom:10px}
+.app-card ul{padding-inline-start:20px;margin-bottom:14px}
+.app-card li{margin-bottom:4px}
+.app-card .demo{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap}
+.app-card .demo a{font-weight:700}
+.tag{display:inline-block;background:var(--gold-soft);color:var(--gold-text);border-radius:20px;padding:2px 10px;font-size:.8rem;font-weight:700}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.filter-btn{border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);border-radius:20px;padding:8px 16px;cursor:pointer;font-size:.95rem;font-family:inherit;min-height:44px}
+.filter-btn:hover{border-color:var(--brand)}
+.filter-btn.active{background:var(--navy-800);border-color:var(--navy-800);color:#fff;font-weight:700}
+.step{position:relative}
+.step .num{background:var(--brand);color:#fff;width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:10px}
+.step h3{margin-bottom:4px}
+.note{background:var(--gold-soft);border:1px solid var(--gold-500);border-radius:10px;padding:12px 14px;margin-top:14px;font-size:.95rem}
+.soon{opacity:.92}
+.soon .tag{background:var(--surface-2);color:var(--muted);border:1px dashed var(--line-strong)}
+.empty{display:none;text-align:center;color:var(--muted);padding:24px 0}
+footer{background:var(--navy-950);color:#CFE0F2;padding:28px 0;text-align:center}
+footer a{color:var(--gold)}
+ul{padding-inline-start:20px}
+@media(max-width:560px){.hero{padding:32px 0 40px}nav{width:100%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap topbar">
+    <a class="brand" href="#top">متجر تطبيقات <span>عمرو مهدي</span></a>
+    <nav>
+      <a href="#apps">التطبيقات</a>
+      <a href="#how">كيف يعمل؟</a>
+      <a href="#soon">قريباً</a>
+      <a href="#links">روابط</a>
+    </nav>
+    <button class="btn" id="themeBtn" type="button">🌙 ليلي</button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <h1>متجر تطبيقات <span>عمرو مهدي</span></h1>
+    <p>أدوات عملية بنيت من خبرة شغل حقيقية: شبكات، شؤون موظفين، بحث عن شغل، وبناء سيرة ذاتية. جرّبها كلها مجاناً من المتصفح — من غير حساب، ومن غير تثبيت، وتشتغل أوفلاين.</p>
+    <div class="cta">
+      <a class="btn gold" href="#apps">تصفّح التطبيقات ←</a>
+      <a class="btn" href="https://amrmahdey3-dotcom.github.io/apps/" style="color:#fff;background:transparent;border-color:#fff">البوابة الرئيسية</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>5</b><span>تطبيقات ومواقع جاهزة للتجربة</span></div>
+      <div class="stat"><b>0</b><span>حساب مطلوب — افتح وجرّب على طول</span></div>
+      <div class="stat"><b>100%</b><span>تعمل من المتصفح على الموبايل والكمبيوتر</span></div>
+      <div class="stat"><b>4</b><span>مشاريع جديدة قادمة قريباً</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="apps">
+  <div class="wrap">
+    <h2>📱 التطبيقات</h2>
+    <p class="lead">اختار التصنيف، أو تصفّح الكل. كل تطبيق له نسخة تجريبية تفتح من المتصفح مباشرة.</p>
+    <div class="filters" role="group" aria-label="تصفية التطبيقات حسب التصنيف">
+      <button class="filter-btn active" type="button" data-filter="all">الكل</button>
+      <button class="filter-btn" type="button" data-filter="network">شبكات</button>
+      <button class="filter-btn" type="button" data-filter="hr">HR</button>
+      <button class="filter-btn" type="button" data-filter="jobs">شغل</button>
+      <button class="filter-btn" type="button" data-filter="cv">سيرة ذاتية</button>
+    </div>
+    <p class="empty" id="emptyMsg">لا توجد تطبيقات في هذا التصنيف حالياً.</p>
+    <div class="grid cols-2" id="appGrid">
+
+      <article class="card app-card" data-category="network">
+        <span class="tag">شبكات</span>
+        <h3><span>NetTools</span></h3>
+        <p class="desc">أدوات الشبكات والاستعداد لشهادة CCNA — كل ما تحتاجه للتدريب في مكان واحد.</p>
+        <ul>
+          <li>حاسبة Subnetting وتقسيم الشبكات</li>
+          <li>بنك أسئلة CCNA موثّق بالشرح</li>
+          <li>محاكي امتحان كامل بمؤقت ونتيجة</li>
+          <li>معامل عملية: VLAN و Routing وغيرها</li>
+        </ul>
+        <div class="demo"><a class="btn primary" href="https://amrmahdey3-dotcom.github.io/apps/nettools.html">جرّب النسخة التجريبية ←</a></div>
+      </article>
+
+      <article class="card app-card" data-category="hr">
+        <span class="tag">HR</span>
+        <h3><span>HR App</span> — تطبيق شؤون الموظفين</h3>
+        <p class="desc">إدارة شؤون الموظفين للمصانع والشركات — من الحضور لحد نهاية الخدمة.</p>
+        <ul>
+          <li>الحضور والانصراف والإجازات</li>
+          <li>المرتبات ونهاية الخدمة</li>
+          <li>وجبات رمضان وكشوفاتها اليومية</li>
+          <li>متابعة شؤون الموظفين والتأمينات</li>
+        </ul>
+        <div class="demo"><a class="btn primary" href="https://amrmahdey3-dotcom.github.io/apps/hr-application.html">جرّب النسخة التجريبية ←</a></div>
+      </article>
+
+      <article class="card app-card" data-category="jobs">
+        <span class="tag">شغل</span>
+        <h3><span>Job Hunt Hub</span></h3>
+        <p class="desc">مركز البحث عن شغل — نظّم تقديماتك ومقابلاتك وخلّي بحثك في مكان واحد.</p>
+        <ul>
+          <li>تتبّع التقديمات على الوظائف وحالتها</li>
+          <li>التحضير للمقابلات وأسئلتها</li>
+          <li>أدوات السيرة الذاتية داخل المركز</li>
+          <li>دليل مرتبات وسلّم وظيفي موثّق</li>
+        </ul>
+        <div class="demo"><a class="btn primary" href="https://amrmahdey3-dotcom.github.io/apps/job-hunt-hub.html">جرّب النسخة التجريبية ←</a></div>
+      </article>
+
+      <article class="card app-card" data-category="cv">
+        <span class="tag">سيرة ذاتية</span>
+        <h3><span>CV Builder</span> — باني السيرة الذاتية</h3>
+        <p class="desc">ابنِ سيرة ذاتية جاهزة لأنظمة التتبع (ATS) بالعربي والإنجليزي — في دقائق.</p>
+        <ul>
+          <li>باني موجّه في 5 خطوات بمعاينة حية</li>
+          <li>قوالب عمود واحد آمنة على ATS</li>
+          <li>فاحص كلمات مقابل إعلان الوظيفة</li>
+          <li>تصدير Word و PDF ونص عادي</li>
+        </ul>
+        <div class="demo">
+          <a class="btn primary" href="https://amrmahdey3-dotcom.github.io/apps/cv-builder.html">جرّب النسخة التجريبية ←</a>
+          <a class="btn" href="https://amrmahdey3-dotcom.github.io/cv-builder-site/">الموقع المستقل ←</a>
+        </div>
+      </article>
+
+      <article class="card app-card" data-category="network">
+        <span class="tag">شبكات</span>
+        <h3><span>CCNA Learn</span> — موقع تعلّم CCNA</h3>
+        <p class="desc">موقع مجاني لتعلّم CCNA 200-301 بالعربي — من الصفر لحد الامتحان.</p>
+        <ul>
+          <li>مسار تعلم مرتب في 6 مراحل</li>
+          <li>حاسبة Subnetting تفاعلية للتدريب</li>
+          <li>أسئلة تدريب سريعة مع الشرح</li>
+          <li>خطة دراسة 8 أسابيع ودليل مرتبات</li>
+        </ul>
+        <div class="demo"><a class="btn primary" href="https://amrmahdey3-dotcom.github.io/ccna-learn/">جرّب النسخة التجريبية ←</a></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <h2>⚙️ كيف يعمل؟</h2>
+    <p class="lead">من غير تعقيد: افتح الرابط، وابدأ على طول. لا تنتظر تحميل متجر ولا إنشاء حساب.</p>
+    <div class="grid cols-2">
+      <div class="card step"><div class="num">1</div><h3>افتح من المتصفح</h3><p>كل التطبيقات صفحات ويب — افتح رابط النسخة التجريبية من الموبايل أو الكمبيوتر، وستعمل مباشرة.</p></div>
+      <div class="card step"><div class="num">2</div><h3>من غير تثبيت</h3><p>لا حاجة لتحميل أي شيء. وإن انقطع الإنترنت بعد أول تحميل، تبقى التطبيقات شغالة أوفلاين.</p></div>
+      <div class="card step"><div class="num">3</div><h3>من غير حساب</h3><p>لا تسجيل ولا كلمة مرور. افتح وجرّب فوراً — وبياناتك تخصّك وحدك.</p></div>
+      <div class="card step"><div class="num">4</div><h3>بياناتك على جهازك</h3><p>البيانات التي تدخلها تُحفظ في متصفحك فقط (localStorage) — لا تُرسل لأي سيرفر، وتبقى معك على جهازك.</p></div>
+    </div>
+    <div class="note">💡 كل التطبيقات مستضافة مجاناً على GitHub Pages. تطبيق أندرويد قيد التحضير — وحتى ذلك الحين، كل شيء يعمل بالكامل من المتصفح.</div>
+  </div>
+</section>
+
+<section id="soon">
+  <div class="wrap">
+    <h2>🚀 قريباً</h2>
+    <p class="lead">مشاريع جديدة تحت التطوير — تابع هذه الصفحة لتعرف الجديد أول بأول.</p>
+    <div class="grid cols-2">
+      <div class="card soon"><span class="tag">قريباً</span><h3>موقع الأدوات المجانية</h3><p>مجموعة أدوات يومية مجانية تعمل من المتصفح — للشغل والدراسة والحياة اليومية.</p></div>
+      <div class="card soon"><span class="tag">قريباً</span><h3>موقع البحث عن شغل</h3><p>موقع مستقل مخصص للبحث عن الوظائف — أدوات التقديم والمقابلات في مكان واحد.</p></div>
+      <div class="card soon"><span class="tag">قريباً</span><h3>موقع HR وشؤون الموظفين</h3><p>موقع مستقل لتطبيق شؤون الموظفين — الحضور والمرتبات والإجازات وقانون العمل.</p></div>
+      <div class="card soon"><span class="tag">قريباً</span><h3>الموقع الشخصي — Portfolio</h3><p>الملف الشخصي الكامل لعمرو مهدي — الخبرة والمشاريع والسيرة الذاتية.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="links">
+  <div class="wrap">
+    <h2>🔗 روابط</h2>
+    <div class="grid cols-3">
+      <div class="card"><h3>البوابة الرئيسية</h3><p>كل التطبيقات في مكان واحد.</p><p><a href="https://amrmahdey3-dotcom.github.io/apps/">افتح البوابة ←</a></p></div>
+      <div class="card"><h3>GitHub</h3><p>مشاريع عمرو مهدي والمصادر المفتوحة.</p><p><a href="https://github.com/amrmahdey3-dotcom">github.com/amrmahdey3-dotcom ←</a></p></div>
+      <div class="card"><h3>LinkedIn</h3><p>الملف المهني لعمرو مهدي.</p><p><a href="https://www.linkedin.com/in/amr-osama-mahdey-029868418">LinkedIn ←</a></p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Developed by Amr Mahdey</b></p>
+    <p>متجر تطبيقات عمرو مهدي — أدوات عملية مجانية للتجربة من المتصفح، من غير حساب ولا تثبيت.</p>
+    <p><a href="https://amrmahdey3-dotcom.github.io/apps/">amrmahdey3-dotcom.github.io/apps</a> · <a href="https://github.com/amrmahdey3-dotcom">GitHub</a> · <a href="https://www.linkedin.com/in/amr-osama-mahdey-029868418">LinkedIn</a></p>
+  </div>
+</footer>
+
+<script>
+/* ---------- theme ---------- */
+var root=document.documentElement;
+var themeBtn=document.getElementById('themeBtn');
+function applyTheme(mode){
+  root.setAttribute('data-theme',mode);
+  themeBtn.textContent=mode==='dark'?'☀️ نهاري':'🌙 ليلي';
+}
+themeBtn.addEventListener('click',function(){
+  var next=root.getAttribute('data-theme')==='dark'?'light':'dark';
+  applyTheme(next);
+  try{localStorage.setItem('apps-store-theme',next);}catch(e){}
+});
+try{if(localStorage.getItem('apps-store-theme')==='dark'){applyTheme('dark');}}catch(e){}
+
+/* ---------- filter ---------- */
+function filterApps(category){
+  var cards=document.querySelectorAll('#appGrid .app-card');
+  var visible=0;
+  cards.forEach(function(card){
+    var show=(category==='all'||card.getAttribute('data-category')===category);
+    card.style.display=show?'':'none';
+    if(show){visible++;}
+  });
+  document.getElementById('emptyMsg').style.display=visible===0?'block':'none';
+  document.querySelectorAll('.filter-btn').forEach(function(btn){
+    btn.classList.toggle('active',btn.getAttribute('data-filter')===category);
+  });
+  return visible;
+}
+document.querySelectorAll('.filter-btn').forEach(function(btn){
+  btn.addEventListener('click',function(){filterApps(btn.getAttribute('data-filter'));});
+});
+</script>
+</body>
+</html>
